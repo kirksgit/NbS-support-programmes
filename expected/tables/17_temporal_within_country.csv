@@ -1,0 +1,5 @@
+"outcome","unit","x_pre2018","n_pre2018","pct_pre2018","x_2018plus","n_2018plus","pct_2018plus","countries_both_periods","records_both_periods","mh_or","mh_lo","mh_hi","mh_p","fe_clustered_or","fe_clustered_p"
+"A route without pre-financing (D3b)","programme records",37,109,33.9,26,185,14.1,8,230,0.26,0.1,0.67,0.0063,0.25,7e-15
+"A route without pre-financing (D3b)","one record per programme family",23,87,26.4,26,182,14.3,8,208,0.3,0.11,0.81,0.024,0.28,2.2e-05
+"Monitoring documented (D4b)","programme records",55,116,47.4,49,194,25.3,9,243,0.44,0.22,0.86,0.027,0.44,0.14
+"Monitoring documented (D4b)","one record per programme family",37,94,39.4,47,191,24.6,9,221,0.57,0.28,1.17,0.19,0.58,0.24

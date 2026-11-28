@@ -1,0 +1,149 @@
+"block","configuration","n","pct"
+"Actor eligibility","homeowners",104,14.7
+"Actor eligibility","homeowners + SMEs",58,8.2
+"Actor eligibility","homeowners + landlords",38,5.4
+"Actor eligibility","homeowners + tenants (direct)",35,5
+"Actor eligibility","homeowners + tenants (consent-dependent)",31,4.4
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent)",28,4
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + SMEs",26,3.7
+"Actor eligibility","homeowners + landlords + SMEs",22,3.1
+"Actor eligibility","homeowners + landlords + co-ops/HOAs + SMEs",20,2.8
+"Actor eligibility","homeowners + tenants (consent-dependent) + SMEs",14,2
+"Actor eligibility","homeowners + landlords + co-ops/HOAs",11,1.6
+"Actor eligibility","homeowners + landlords + co-ops/HOAs + NGOs + SMEs + social housing",11,1.6
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + SMEs",11,1.6
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs + social housing",9,1.3
+"Actor eligibility","homeowners + landlords + co-ops/HOAs + schools + NGOs + SMEs + social housing",8,1.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + NGOs + SMEs",8,1.1
+"Actor eligibility","no actor documented",8,1.1
+"Actor eligibility","homeowners + co-ops/HOAs + SMEs",7,1
+"Actor eligibility","homeowners + landlords + co-ops/HOAs + NGOs + SMEs",7,1
+"Actor eligibility","homeowners + landlords + tenants (direct)",7,1
+"Actor eligibility","homeowners + landlords + tenants (direct) + SMEs",7,1
+"Actor eligibility","homeowners + NGOs",6,0.8
+"Actor eligibility","homeowners + NGOs + SMEs",6,0.8
+"Actor eligibility","homeowners + landlords + co-ops/HOAs + schools + NGOs + SMEs",6,0.8
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs",6,0.8
+"Actor eligibility","homeowners + landlords + tenants (direct) + NGOs + SMEs",6,0.8
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + NGOs + SMEs + informal groups",5,0.7
+"Actor eligibility","homeowners + tenants (direct) + NGOs + SMEs",5,0.7
+"Actor eligibility","homeowners + co-ops/HOAs + schools + NGOs + SMEs",4,0.6
+"Actor eligibility","homeowners + landlords + NGOs + SMEs",4,0.6
+"Actor eligibility","homeowners + landlords + schools + SMEs",4,0.6
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + NGOs + SMEs + social housing",4,0.6
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + SMEs",4,0.6
+"Actor eligibility","homeowners + schools + SMEs",4,0.6
+"Actor eligibility","homeowners + tenants (consent-dependent) + NGOs + SMEs",4,0.6
+"Actor eligibility","NGOs + informal groups",3,0.4
+"Actor eligibility","co-ops/HOAs",3,0.4
+"Actor eligibility","homeowners + co-ops/HOAs + NGOs + SMEs",3,0.4
+"Actor eligibility","homeowners + co-ops/HOAs + schools + SMEs",3,0.4
+"Actor eligibility","homeowners + landlords + co-ops/HOAs + schools + SMEs",3,0.4
+"Actor eligibility","homeowners + landlords + schools + NGOs + SMEs",3,0.4
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + NGOs + SMEs",3,0.4
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + NGOs",3,0.4
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs",3,0.4
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs + social housing + informal groups",3,0.4
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + SMEs + social housing",3,0.4
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + schools + NGOs + SMEs",3,0.4
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + schools + SMEs",3,0.4
+"Actor eligibility","homeowners + tenants (consent-dependent) + co-ops/HOAs + SMEs",3,0.4
+"Actor eligibility","homeowners + tenants (consent-dependent) + schools + SMEs",3,0.4
+"Actor eligibility","homeowners + tenants (direct) + co-ops/HOAs",3,0.4
+"Actor eligibility","homeowners + tenants (direct) + co-ops/HOAs + SMEs",3,0.4
+"Actor eligibility","NGOs",2,0.3
+"Actor eligibility","SMEs",2,0.3
+"Actor eligibility","co-ops/HOAs + schools + NGOs + SMEs",2,0.3
+"Actor eligibility","homeowners + NGOs + informal groups",2,0.3
+"Actor eligibility","homeowners + landlords + NGOs + SMEs + social housing",2,0.3
+"Actor eligibility","homeowners + landlords + co-ops/HOAs + NGOs",2,0.3
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + NGOs + SMEs + social housing + informal groups",2,0.3
+"Actor eligibility","homeowners + landlords + tenants (direct) + co-ops/HOAs + NGOs + SMEs",2,0.3
+"Actor eligibility","homeowners + landlords + tenants (direct) + co-ops/HOAs + NGOs + SMEs + social housing",2,0.3
+"Actor eligibility","homeowners + landlords + tenants (direct) + co-ops/HOAs + schools + SMEs",2,0.3
+"Actor eligibility","homeowners + landlords + tenants (direct) + schools + NGOs + SMEs",2,0.3
+"Actor eligibility","homeowners + schools + NGOs",2,0.3
+"Actor eligibility","homeowners + tenants (consent-dependent) + co-ops/HOAs",2,0.3
+"Actor eligibility","homeowners + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs + social housing + informal groups",2,0.3
+"Actor eligibility","homeowners + tenants (consent-dependent) + schools + NGOs + SMEs",2,0.3
+"Actor eligibility","homeowners + tenants (consent-dependent) + schools + NGOs + SMEs + informal groups",2,0.3
+"Actor eligibility","homeowners + tenants (direct) + NGOs",2,0.3
+"Actor eligibility","homeowners + tenants (direct) + SMEs",2,0.3
+"Actor eligibility","homeowners + tenants (direct) + co-ops/HOAs + NGOs + SMEs",2,0.3
+"Actor eligibility","homeowners + tenants (direct) + schools + NGOs + SMEs",2,0.3
+"Actor eligibility","landlords + SMEs",2,0.3
+"Actor eligibility","landlords + schools",2,0.3
+"Actor eligibility","homeowners + co-ops/HOAs",1,0.1
+"Actor eligibility","homeowners + co-ops/HOAs + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + co-ops/HOAs + SMEs + social housing",1,0.1
+"Actor eligibility","homeowners + co-ops/HOAs + schools + NGOs",1,0.1
+"Actor eligibility","homeowners + co-ops/HOAs + schools + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + co-ops/HOAs + schools + NGOs + SMEs + social housing",1,0.1
+"Actor eligibility","homeowners + co-ops/HOAs + schools + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + landlords + NGOs",1,0.1
+"Actor eligibility","homeowners + landlords + SMEs + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + co-ops/HOAs + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + landlords + co-ops/HOAs + schools + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + landlords + co-ops/HOAs + schools + NGOs + SMEs + social housing + informal groups",1,0.1
+"Actor eligibility","homeowners + landlords + co-ops/HOAs + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + schools + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + landlords + schools + NGOs + SMEs + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + schools + SMEs + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + NGOs",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + NGOs + SMEs + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + SMEs + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + schools + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + schools + NGOs + SMEs + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (consent-dependent) + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (direct) + NGOs",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (direct) + co-ops/HOAs",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (direct) + co-ops/HOAs + NGOs",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (direct) + co-ops/HOAs + SMEs + social housing",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (direct) + co-ops/HOAs + schools + NGOs",1,0.1
+"Actor eligibility","homeowners + landlords + tenants (direct) + co-ops/HOAs + schools + NGOs + SMEs + social housing + informal groups",1,0.1
+"Actor eligibility","homeowners + schools",1,0.1
+"Actor eligibility","homeowners + schools + NGOs + SMEs",1,0.1
+"Actor eligibility","homeowners + schools + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + schools + NGOs + SMEs + social housing",1,0.1
+"Actor eligibility","homeowners + tenants (consent-dependent) + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + tenants (consent-dependent) + NGOs + informal groups",1,0.1
+"Actor eligibility","homeowners + tenants (consent-dependent) + co-ops/HOAs + NGOs",1,0.1
+"Actor eligibility","homeowners + tenants (consent-dependent) + co-ops/HOAs + NGOs + SMEs",1,0.1
+"Actor eligibility","homeowners + tenants (consent-dependent) + co-ops/HOAs + informal groups",1,0.1
+"Actor eligibility","homeowners + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs",1,0.1
+"Actor eligibility","homeowners + tenants (consent-dependent) + schools",1,0.1
+"Actor eligibility","homeowners + tenants (consent-dependent) + schools + NGOs",1,0.1
+"Actor eligibility","homeowners + tenants (direct) + NGOs + informal groups",1,0.1
+"Actor eligibility","homeowners + tenants (direct) + NGOs + social housing + informal groups",1,0.1
+"Actor eligibility","homeowners + tenants (direct) + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + tenants (direct) + co-ops/HOAs + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + tenants (direct) + co-ops/HOAs + NGOs + informal groups",1,0.1
+"Actor eligibility","homeowners + tenants (direct) + co-ops/HOAs + schools + NGOs + SMEs",1,0.1
+"Actor eligibility","homeowners + tenants (direct) + informal groups",1,0.1
+"Actor eligibility","homeowners + tenants (direct) + schools",1,0.1
+"Actor eligibility","homeowners + tenants (direct) + schools + NGOs + SMEs + informal groups",1,0.1
+"Actor eligibility","homeowners + tenants (direct) + schools + NGOs + social housing",1,0.1
+"Actor eligibility","homeowners + tenants (direct) + schools + SMEs",1,0.1
+"Actor eligibility","landlords",1,0.1
+"Actor eligibility","landlords + co-ops/HOAs",1,0.1
+"Actor eligibility","landlords + co-ops/HOAs + SMEs",1,0.1
+"Actor eligibility","landlords + co-ops/HOAs + schools + NGOs + SMEs + social housing",1,0.1
+"Actor eligibility","landlords + co-ops/HOAs + schools + SMEs + social housing",1,0.1
+"Actor eligibility","landlords + schools + SMEs",1,0.1
+"Actor eligibility","landlords + tenants (consent-dependent) + SMEs",1,0.1
+"Actor eligibility","landlords + tenants (consent-dependent) + schools + NGOs + SMEs",1,0.1
+"Actor eligibility","schools + NGOs",1,0.1
+"Actor eligibility","schools + NGOs + SMEs",1,0.1
+"Actor eligibility","schools + NGOs + informal groups",1,0.1
+"Actor eligibility","schools + NGOs + social housing",1,0.1
+"Actor eligibility","tenants (consent-dependent) + schools + NGOs + social housing + informal groups",1,0.1
+"Actor eligibility","tenants (direct)",1,0.1
+"Actor eligibility","tenants (direct) + co-ops/HOAs + schools + SMEs",1,0.1

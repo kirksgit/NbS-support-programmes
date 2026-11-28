@@ -1,0 +1,26 @@
+"typology_k","region_mod","n","share"
+"Class 1","North America",93,0.343173431734317
+"Class 1","Central/Eastern Europe",6,0.022140221402214
+"Class 1","East Asia",45,0.166051660516605
+"Class 1","Other regions",9,0.033210332103321
+"Class 1","Western Europe",118,0.435424354243542
+"Class 2","North America",20,0.163934426229508
+"Class 2","Central/Eastern Europe",9,0.0737704918032787
+"Class 2","East Asia",52,0.426229508196721
+"Class 2","Other regions",6,0.0491803278688525
+"Class 2","Western Europe",35,0.286885245901639
+"Class 3","North America",148,0.747474747474748
+"Class 3","Central/Eastern Europe",3,0.0151515151515152
+"Class 3","East Asia",24,0.121212121212121
+"Class 3","Other regions",7,0.0353535353535354
+"Class 3","Western Europe",16,0.0808080808080808
+"Class 4","North America",71,0.865853658536585
+"Class 4","Central/Eastern Europe",5,0.0609756097560976
+"Class 4","East Asia",2,0.024390243902439
+"Class 4","Other regions",1,0.0121951219512195
+"Class 4","Western Europe",3,0.0365853658536585
+"Opacity group","North America",15,0.441176470588235
+"Opacity group","Central/Eastern Europe",3,0.0882352941176471
+"Opacity group","East Asia",2,0.0588235294117647
+"Opacity group","Other regions",2,0.0588235294117647
+"Opacity group","Western Europe",12,0.352941176470588

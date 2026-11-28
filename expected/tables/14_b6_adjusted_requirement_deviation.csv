@@ -1,0 +1,92 @@
+"cellv","type","requirement","block","dev","sig","n","baseline"
+"Dispersed x Owner-dominated","Frame cell","Property-controller pathway (D2)","Authority and spatial control",44.1057144813041,TRUE,136,0.598302687411598
+"Intermediate x Renter-majority","Frame cell","Property-controller pathway (D2)","Authority and spatial control",-9.43954341153761,TRUE,74,0.598302687411598
+"Compact / vertical x Renter-majority","Frame cell","Property-controller pathway (D2)","Authority and spatial control",5.95302878740218,TRUE,59,0.598302687411598
+"Intermediate x Mixed tenure","Frame cell","Property-controller pathway (D2)","Authority and spatial control",-23.7338121769181,TRUE,113,0.598302687411598
+"Dispersed x Mixed tenure","Frame cell","Property-controller pathway (D2)","Authority and spatial control",-25.9168176440375,TRUE,148,0.598302687411598
+"Intermediate x Owner-dominated","Frame cell","Property-controller pathway (D2)","Authority and spatial control",NA,NA,67,0.598302687411598
+"Compact / vertical x Mixed tenure","Frame cell","Property-controller pathway (D2)","Authority and spatial control",-15.5360555415315,FALSE,47,0.598302687411598
+"Dispersed x Renter-majority","Frame cell","Property-controller pathway (D2)","Authority and spatial control",3.4273427717359,FALSE,46,0.598302687411598
+"Compact / vertical x Owner-dominated","Frame cell","Property-controller pathway (D2)","Authority and spatial control",NA,NA,12,0.598302687411598
+"Flood or stormwater exposure","Hazard overlay","Property-controller pathway (D2)","Authority and spatial control",4.20116144679259,TRUE,499,0.598302687411598
+"Heat exposure","Hazard overlay","Property-controller pathway (D2)","Authority and spatial control",1.04898509219435,FALSE,222,0.598302687411598
+"Drought or water scarcity","Hazard overlay","Property-controller pathway (D2)","Authority and spatial control",-10.991634488973,TRUE,203,0.598302687411598
+"Biodiversity-loss objective","Hazard overlay","Property-controller pathway (D2)","Authority and spatial control",-5.54308896662201,FALSE,206,0.598302687411598
+"Dispersed x Owner-dominated","Frame cell","Tenant or collective route (D2)","Authority and spatial control",-6.04926310881343,TRUE,131,0.73015873015873
+"Intermediate x Renter-majority","Frame cell","Tenant or collective route (D2)","Authority and spatial control",-3.78252085539558,FALSE,73,0.73015873015873
+"Compact / vertical x Renter-majority","Frame cell","Tenant or collective route (D2)","Authority and spatial control",8.81354183739367,FALSE,57,0.73015873015873
+"Intermediate x Mixed tenure","Frame cell","Tenant or collective route (D2)","Authority and spatial control",-0.617176596690061,FALSE,110,0.73015873015873
+"Dispersed x Mixed tenure","Frame cell","Tenant or collective route (D2)","Authority and spatial control",-3.23914701653386,FALSE,147,0.73015873015873
+"Intermediate x Owner-dominated","Frame cell","Tenant or collective route (D2)","Authority and spatial control",2.11935293276919,FALSE,67,0.73015873015873
+"Compact / vertical x Mixed tenure","Frame cell","Tenant or collective route (D2)","Authority and spatial control",12.4139297306289,TRUE,46,0.73015873015873
+"Dispersed x Renter-majority","Frame cell","Tenant or collective route (D2)","Authority and spatial control",-1.09147061577627,FALSE,46,0.73015873015873
+"Compact / vertical x Owner-dominated","Frame cell","Tenant or collective route (D2)","Authority and spatial control",11.9971735708595,FALSE,12,0.73015873015873
+"Flood or stormwater exposure","Hazard overlay","Tenant or collective route (D2)","Authority and spatial control",-0.280877283836489,FALSE,486,0.73015873015873
+"Heat exposure","Hazard overlay","Tenant or collective route (D2)","Authority and spatial control",5.05760459470477,FALSE,218,0.73015873015873
+"Drought or water scarcity","Hazard overlay","Tenant or collective route (D2)","Authority and spatial control",2.39221763030821,FALSE,201,0.73015873015873
+"Biodiversity-loss objective","Hazard overlay","Tenant or collective route (D2)","Authority and spatial control",1.78232668691056,FALSE,204,0.73015873015873
+"Dispersed x Owner-dominated","Frame cell","Measure-specific technical requirements met (D3a)","Physical and technical setting",1.58768152745516,FALSE,136,0.561877667140825
+"Intermediate x Renter-majority","Frame cell","Measure-specific technical requirements met (D3a)","Physical and technical setting",4.81717029143493,FALSE,74,0.561877667140825
+"Compact / vertical x Renter-majority","Frame cell","Measure-specific technical requirements met (D3a)","Physical and technical setting",5.99686359870825,FALSE,57,0.561877667140825
+"Intermediate x Mixed tenure","Frame cell","Measure-specific technical requirements met (D3a)","Physical and technical setting",-3.50499685683576,FALSE,113,0.561877667140825
+"Dispersed x Mixed tenure","Frame cell","Measure-specific technical requirements met (D3a)","Physical and technical setting",-4.42041457257388,FALSE,147,0.561877667140825
+"Intermediate x Owner-dominated","Frame cell","Measure-specific technical requirements met (D3a)","Physical and technical setting",-8.27179552728809,FALSE,66,0.561877667140825
+"Compact / vertical x Mixed tenure","Frame cell","Measure-specific technical requirements met (D3a)","Physical and technical setting",9.86597920720752,FALSE,47,0.561877667140825
+"Dispersed x Renter-majority","Frame cell","Measure-specific technical requirements met (D3a)","Physical and technical setting",-5.04090887799172,FALSE,46,0.561877667140825
+"Compact / vertical x Owner-dominated","Frame cell","Measure-specific technical requirements met (D3a)","Physical and technical setting",17.5725290890321,FALSE,12,0.561877667140825
+"Flood or stormwater exposure","Hazard overlay","Measure-specific technical requirements met (D3a)","Physical and technical setting",0.242270982416737,FALSE,497,0.561877667140825
+"Heat exposure","Hazard overlay","Measure-specific technical requirements met (D3a)","Physical and technical setting",-12.7610580191894,FALSE,219,0.561877667140825
+"Drought or water scarcity","Hazard overlay","Measure-specific technical requirements met (D3a)","Physical and technical setting",0.171698873884041,FALSE,202,0.561877667140825
+"Biodiversity-loss objective","Hazard overlay","Measure-specific technical requirements met (D3a)","Physical and technical setting",-14.8763730970755,FALSE,205,0.561877667140825
+"Dispersed x Owner-dominated","Frame cell","Administrative guidance (D3c)","Physical and technical setting",-9.32152974106558,TRUE,132,0.353025936599424
+"Intermediate x Renter-majority","Frame cell","Administrative guidance (D3c)","Physical and technical setting",4.15223263633181,FALSE,73,0.353025936599424
+"Compact / vertical x Renter-majority","Frame cell","Administrative guidance (D3c)","Physical and technical setting",2.18515324929438,FALSE,57,0.353025936599424
+"Intermediate x Mixed tenure","Frame cell","Administrative guidance (D3c)","Physical and technical setting",5.88286067732719,TRUE,111,0.353025936599424
+"Dispersed x Mixed tenure","Frame cell","Administrative guidance (D3c)","Physical and technical setting",-5.50537858313958,TRUE,147,0.353025936599424
+"Intermediate x Owner-dominated","Frame cell","Administrative guidance (D3c)","Physical and technical setting",6.14690771940638,FALSE,66,0.353025936599424
+"Compact / vertical x Mixed tenure","Frame cell","Administrative guidance (D3c)","Physical and technical setting",8.89742592892443,TRUE,45,0.353025936599424
+"Dispersed x Renter-majority","Frame cell","Administrative guidance (D3c)","Physical and technical setting",-3.46492154484052,FALSE,46,0.353025936599424
+"Compact / vertical x Owner-dominated","Frame cell","Administrative guidance (D3c)","Physical and technical setting",5.78259384993338,FALSE,12,0.353025936599424
+"Flood or stormwater exposure","Hazard overlay","Administrative guidance (D3c)","Physical and technical setting",-1.37531584438931,FALSE,490,0.353025936599424
+"Heat exposure","Hazard overlay","Administrative guidance (D3c)","Physical and technical setting",3.1733024266098,FALSE,219,0.353025936599424
+"Drought or water scarcity","Hazard overlay","Administrative guidance (D3c)","Physical and technical setting",-3.35816480928005,FALSE,199,0.353025936599424
+"Biodiversity-loss objective","Hazard overlay","Administrative guidance (D3c)","Physical and technical setting",5.60048585565355,FALSE,202,0.353025936599424
+"Dispersed x Owner-dominated","Frame cell","Hazard-responsive portfolio (D1)","Environmental demand",-0.42847504312431,FALSE,136,0.965860597439545
+"Intermediate x Renter-majority","Frame cell","Hazard-responsive portfolio (D1)","Environmental demand",0.271387559672331,FALSE,74,0.965860597439545
+"Compact / vertical x Renter-majority","Frame cell","Hazard-responsive portfolio (D1)","Environmental demand",-3.79870303979974,FALSE,57,0.965860597439545
+"Intermediate x Mixed tenure","Frame cell","Hazard-responsive portfolio (D1)","Environmental demand",2.7531554501192,FALSE,113,0.965860597439545
+"Dispersed x Mixed tenure","Frame cell","Hazard-responsive portfolio (D1)","Environmental demand",-1.01280696747377,FALSE,147,0.965860597439545
+"Intermediate x Owner-dominated","Frame cell","Hazard-responsive portfolio (D1)","Environmental demand",-3.97362921006189,FALSE,66,0.965860597439545
+"Compact / vertical x Mixed tenure","Frame cell","Hazard-responsive portfolio (D1)","Environmental demand",NA,NA,47,0.965860597439545
+"Dispersed x Renter-majority","Frame cell","Hazard-responsive portfolio (D1)","Environmental demand",2.71320014457908,FALSE,46,0.965860597439545
+"Compact / vertical x Owner-dominated","Frame cell","Hazard-responsive portfolio (D1)","Environmental demand",-3.86760097846441,FALSE,12,0.965860597439545
+"Flood or stormwater exposure","Hazard overlay","Hazard-responsive portfolio (D1)","Environmental demand",0.281179489526151,FALSE,497,0.965860597439545
+"Heat exposure","Hazard overlay","Hazard-responsive portfolio (D1)","Environmental demand",-0.914948973546115,FALSE,219,0.965860597439545
+"Drought or water scarcity","Hazard overlay","Hazard-responsive portfolio (D1)","Environmental demand",0.0576062253155207,FALSE,202,0.965860597439545
+"Biodiversity-loss objective","Hazard overlay","Hazard-responsive portfolio (D1)","Environmental demand",-3.45507850069934,FALSE,205,0.965860597439545
+"Dispersed x Owner-dominated","Frame cell","Maintenance responsibility and support (D4a)","Post-installation and learning",-9.31077478519822,TRUE,136,0.1004243281471
+"Intermediate x Renter-majority","Frame cell","Maintenance responsibility and support (D4a)","Post-installation and learning",-1.06934057502447,FALSE,74,0.1004243281471
+"Compact / vertical x Renter-majority","Frame cell","Maintenance responsibility and support (D4a)","Post-installation and learning",2.1108364308876,FALSE,59,0.1004243281471
+"Intermediate x Mixed tenure","Frame cell","Maintenance responsibility and support (D4a)","Post-installation and learning",5.53029846050582,TRUE,113,0.1004243281471
+"Dispersed x Mixed tenure","Frame cell","Maintenance responsibility and support (D4a)","Post-installation and learning",1.37064262995546,FALSE,148,0.1004243281471
+"Intermediate x Owner-dominated","Frame cell","Maintenance responsibility and support (D4a)","Post-installation and learning",-1.32455361572741,FALSE,67,0.1004243281471
+"Compact / vertical x Mixed tenure","Frame cell","Maintenance responsibility and support (D4a)","Post-installation and learning",-2.79418396747523,FALSE,47,0.1004243281471
+"Dispersed x Renter-majority","Frame cell","Maintenance responsibility and support (D4a)","Post-installation and learning",4.70811633799207,FALSE,46,0.1004243281471
+"Compact / vertical x Owner-dominated","Frame cell","Maintenance responsibility and support (D4a)","Post-installation and learning",NA,NA,12,0.1004243281471
+"Flood or stormwater exposure","Hazard overlay","Maintenance responsibility and support (D4a)","Post-installation and learning",0.256306447273909,FALSE,499,0.1004243281471
+"Heat exposure","Hazard overlay","Maintenance responsibility and support (D4a)","Post-installation and learning",-0.406118749178878,FALSE,222,0.1004243281471
+"Drought or water scarcity","Hazard overlay","Maintenance responsibility and support (D4a)","Post-installation and learning",2.48622832384619,FALSE,203,0.1004243281471
+"Biodiversity-loss objective","Hazard overlay","Maintenance responsibility and support (D4a)","Post-installation and learning",10.109750647612,TRUE,206,0.1004243281471
+"Dispersed x Owner-dominated","Frame cell","Monitoring, feedback and review (D4b)","Post-installation and learning",-4.04064428488791,FALSE,136,0.241867043847242
+"Intermediate x Renter-majority","Frame cell","Monitoring, feedback and review (D4b)","Post-installation and learning",10.43246739616,FALSE,74,0.241867043847242
+"Compact / vertical x Renter-majority","Frame cell","Monitoring, feedback and review (D4b)","Post-installation and learning",9.07094186353376,TRUE,59,0.241867043847242
+"Intermediate x Mixed tenure","Frame cell","Monitoring, feedback and review (D4b)","Post-installation and learning",-4.07054000982267,FALSE,113,0.241867043847242
+"Dispersed x Mixed tenure","Frame cell","Monitoring, feedback and review (D4b)","Post-installation and learning",-6.8722360092567,TRUE,148,0.241867043847242
+"Intermediate x Owner-dominated","Frame cell","Monitoring, feedback and review (D4b)","Post-installation and learning",-0.112457571874341,FALSE,67,0.241867043847242
+"Compact / vertical x Mixed tenure","Frame cell","Monitoring, feedback and review (D4b)","Post-installation and learning",29.7493626869444,TRUE,47,0.241867043847242
+"Dispersed x Renter-majority","Frame cell","Monitoring, feedback and review (D4b)","Post-installation and learning",-20.7103038624255,TRUE,46,0.241867043847242
+"Compact / vertical x Owner-dominated","Frame cell","Monitoring, feedback and review (D4b)","Post-installation and learning",12.3757273181215,FALSE,12,0.241867043847242
+"Flood or stormwater exposure","Hazard overlay","Monitoring, feedback and review (D4b)","Post-installation and learning",-1.0299062269719,FALSE,499,0.241867043847242
+"Heat exposure","Hazard overlay","Monitoring, feedback and review (D4b)","Post-installation and learning",6.76099311946983,FALSE,222,0.241867043847242
+"Drought or water scarcity","Hazard overlay","Monitoring, feedback and review (D4b)","Post-installation and learning",-6.62640642954661,TRUE,203,0.241867043847242
+"Biodiversity-loss objective","Hazard overlay","Monitoring, feedback and review (D4b)","Post-installation and learning",9.9890342652839,FALSE,206,0.241867043847242

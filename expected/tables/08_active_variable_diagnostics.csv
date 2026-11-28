@@ -1,0 +1,13 @@
+"variable","label","n_levels","modal_level","modal_share","undocumented_share","cramers_v_country","cramers_v_region","near_constant","country_patterned"
+"C_spatial","Spatial targeting",5,"Citywide (untargeted)",0.695898161244696,0,0.208376897637926,0.1438554858716,FALSE,FALSE
+"H_admin","Applicant-facing provisions",4,"Guide and forms",0.694483734087694,0.0198019801980198,0.118689864400855,0.119840516660272,FALSE,FALSE
+"G_payment","Payment configuration",6,"Reimbursement",0.681753889674682,0.0721357850070721,0.200773812922741,0.200531582988784,FALSE,FALSE
+"E_instrument","Instrument package",6,"Financial + technical",0.541725601131542,0,0.24483724639009,0.242450927839487,FALSE,FALSE
+"J_monitor","Monitoring elements",5,"Webpage reporting or feedback",0.541725601131542,0.213578500707214,0.198340005208052,0.184732310221744,FALSE,FALSE
+"I_steward","Post-installation elements",5,"None documented",0.54031117397454,0.54031117397454,0.184228460507476,0.153553125871262,FALSE,FALSE
+"L_horizon","Funding horizon",3,"Not stated",0.503536067892503,0.503536067892503,0.233889241560609,0.19344312734844,FALSE,FALSE
+"K_delivery","Delivery architecture",3,"Single body",0.476661951909477,0,0.298888024146997,0.272201766260569,FALSE,FALSE
+"F_enablers","Technical enabler set",6,"Standards and advice",0.428571428571429,0.101838755304102,0.249455639767511,0.240758008155546,FALSE,FALSE
+"B_portfolio","Intervention portfolio class",8,"Storage only",0.360678925035361,0.00565770862800566,0.31599953475242,0.371757858614993,FALSE,TRUE
+"A_objective","Environmental objective class",7,"Water-conservation-led",0.32956152758133,0,0.36552112306334,0.400112176577681,FALSE,TRUE
+"D_actors","Eligible-actor set",7,"Civil society or informal included",0.281471004243281,0.0113154172560113,0.193308997433523,0.204646666077434,FALSE,FALSE

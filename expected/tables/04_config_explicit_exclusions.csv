@@ -1,0 +1,18 @@
+"block","configuration","n","pct"
+"Explicit actor exclusions","no explicit exclusion",551,77.9
+"Explicit actor exclusions","tenants excluded",95,13.4
+"Explicit actor exclusions","co-ops/HOAs excluded + social housing excluded",13,1.8
+"Explicit actor exclusions","social housing excluded",11,1.6
+"Explicit actor exclusions","homeowners excluded + landlords excluded + tenants excluded",5,0.7
+"Explicit actor exclusions","co-ops/HOAs excluded",4,0.6
+"Explicit actor exclusions","landlords excluded",4,0.6
+"Explicit actor exclusions","landlords excluded + co-ops/HOAs excluded + social housing excluded",4,0.6
+"Explicit actor exclusions","landlords excluded + tenants excluded + co-ops/HOAs excluded + social housing excluded",4,0.6
+"Explicit actor exclusions","homeowners excluded + tenants excluded",3,0.4
+"Explicit actor exclusions","landlords excluded + social housing excluded",3,0.4
+"Explicit actor exclusions","tenants excluded + social housing excluded",3,0.4
+"Explicit actor exclusions","landlords excluded + tenants excluded",2,0.3
+"Explicit actor exclusions","tenants excluded + co-ops/HOAs excluded",2,0.3
+"Explicit actor exclusions","homeowners excluded",1,0.1
+"Explicit actor exclusions","homeowners excluded + landlords excluded + tenants excluded + social housing excluded",1,0.1
+"Explicit actor exclusions","landlords excluded + tenants excluded + social housing excluded",1,0.1

@@ -1,0 +1,452 @@
+"block","assigned_label","raw_configuration","n","pct_of_label"
+"Technical enablement","Four or more enablers","technical standards (C-5) + housing-type guidance (D-8) + technical advice (E-13) + design costs eligible (E-21)",30,96.8
+"Technical enablement","Four or more enablers","technical standards (C-5) + permit fast-track (C-6) + permit fee waiver (C-7) + technical advice (E-13)",1,3.2
+"Technical enablement","Indeterminate","technical advice (E-13)",1,25
+"Technical enablement","Indeterminate","technical standards (C-5)",1,25
+"Technical enablement","Indeterminate","technical standards (C-5) + technical advice (E-13)",1,25
+"Technical enablement","Indeterminate","technical standards (C-5) + technical advice (E-13) + design costs eligible (E-21)",1,25
+"Technical enablement","No enabler documented","none documented",61,100
+"Technical enablement","One enabler","technical advice (E-13)",127,62.6
+"Technical enablement","One enabler","technical standards (C-5)",65,32
+"Technical enablement","One enabler","housing-type guidance (D-8)",7,3.4
+"Technical enablement","One enabler","design costs eligible (E-21)",3,1.5
+"Technical enablement","One enabler","permit fee waiver (C-7)",1,0.5
+"Technical enablement","Two to three enablers","technical standards (C-5) + technical advice (E-13)",203,49.8
+"Technical enablement","Two to three enablers","technical standards (C-5) + housing-type guidance (D-8) + technical advice (E-13)",95,23.3
+"Technical enablement","Two to three enablers","technical standards (C-5) + technical advice (E-13) + design costs eligible (E-21)",33,8.1
+"Technical enablement","Two to three enablers","housing-type guidance (D-8) + technical advice (E-13)",23,5.6
+"Technical enablement","Two to three enablers","technical standards (C-5) + housing-type guidance (D-8)",17,4.2
+"Technical enablement","Two to three enablers","technical advice (E-13) + design costs eligible (E-21)",10,2.5
+"Technical enablement","Two to three enablers","technical standards (C-5) + housing-type guidance (D-8) + design costs eligible (E-21)",10,2.5
+"Technical enablement","Two to three enablers","technical standards (C-5) + design costs eligible (E-21)",7,1.7
+"Technical enablement","Two to three enablers","housing-type guidance (D-8) + technical advice (E-13) + design costs eligible (E-21)",3,0.7
+"Technical enablement","Two to three enablers","technical standards (C-5) + permit fee waiver (C-7) + technical advice (E-13)",3,0.7
+"Technical enablement","Two to three enablers","permit fee waiver (C-7) + housing-type guidance (D-8) + technical advice (E-13)",2,0.5
+"Technical enablement","Two to three enablers","housing-type guidance (D-8) + design costs eligible (E-21)",1,0.2
+"Technical enablement","Two to three enablers","permit fee waiver (C-7) + technical advice (E-13)",1,0.2
+"Tenure & authority access","Confirmed misfit","homeowners",7,63.6
+"Tenure & authority access","Confirmed misfit","NGOs",1,9.1
+"Tenure & authority access","Confirmed misfit","NGOs + informal groups",1,9.1
+"Tenure & authority access","Confirmed misfit","schools + NGOs",1,9.1
+"Tenure & authority access","Confirmed misfit","schools + NGOs + informal groups",1,9.1
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords",38,19.8
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + SMEs",22,11.5
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs + SMEs",20,10.4
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs",11,5.7
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs + NGOs + SMEs + social housing",11,5.7
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs + schools + NGOs + SMEs + social housing",8,4.2
+"Tenure & authority access","Controller/collective pathway","homeowners + co-ops/HOAs + SMEs",7,3.6
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs + NGOs + SMEs",7,3.6
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs + schools + NGOs + SMEs",6,3.1
+"Tenure & authority access","Controller/collective pathway","homeowners + co-ops/HOAs + schools + NGOs + SMEs",4,2.1
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + NGOs + SMEs",4,2.1
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + schools + SMEs",4,2.1
+"Tenure & authority access","Controller/collective pathway","co-ops/HOAs",3,1.6
+"Tenure & authority access","Controller/collective pathway","homeowners + co-ops/HOAs + NGOs + SMEs",3,1.6
+"Tenure & authority access","Controller/collective pathway","homeowners + co-ops/HOAs + schools + SMEs",3,1.6
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs + schools + SMEs",3,1.6
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + schools + NGOs + SMEs",3,1.6
+"Tenure & authority access","Controller/collective pathway","co-ops/HOAs + schools + NGOs + SMEs",2,1
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + NGOs + SMEs + social housing",2,1
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs + NGOs",2,1
+"Tenure & authority access","Controller/collective pathway","landlords + SMEs",2,1
+"Tenure & authority access","Controller/collective pathway","landlords + schools",2,1
+"Tenure & authority access","Controller/collective pathway","homeowners + co-ops/HOAs",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + co-ops/HOAs + NGOs + SMEs + informal groups",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + co-ops/HOAs + SMEs + social housing",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + co-ops/HOAs + schools + NGOs",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + co-ops/HOAs + schools + NGOs + SMEs + informal groups",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + co-ops/HOAs + schools + NGOs + SMEs + social housing",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + co-ops/HOAs + schools + SMEs + informal groups",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + NGOs",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + SMEs + social housing",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs + NGOs + SMEs + informal groups",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs + schools + NGOs + SMEs + informal groups",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs + schools + NGOs + SMEs + social housing + informal groups",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + co-ops/HOAs + social housing",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + schools + NGOs + SMEs + informal groups",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + schools + NGOs + SMEs + social housing",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + schools + SMEs + social housing",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + landlords + social housing",1,0.5
+"Tenure & authority access","Controller/collective pathway","homeowners + schools + NGOs + SMEs + social housing",1,0.5
+"Tenure & authority access","Controller/collective pathway","landlords",1,0.5
+"Tenure & authority access","Controller/collective pathway","landlords + co-ops/HOAs",1,0.5
+"Tenure & authority access","Controller/collective pathway","landlords + co-ops/HOAs + SMEs",1,0.5
+"Tenure & authority access","Controller/collective pathway","landlords + co-ops/HOAs + schools + NGOs + SMEs + social housing",1,0.5
+"Tenure & authority access","Controller/collective pathway","landlords + co-ops/HOAs + schools + SMEs + social housing",1,0.5
+"Tenure & authority access","Controller/collective pathway","landlords + schools + SMEs",1,0.5
+"Tenure & authority access","Controller/collective pathway","schools + NGOs + social housing",1,0.5
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct)",35,34.7
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct)",7,6.9
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + SMEs",7,6.9
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + NGOs + SMEs",6,5.9
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + NGOs + SMEs",5,5
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + co-ops/HOAs",3,3
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + co-ops/HOAs + SMEs",3,3
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + co-ops/HOAs + NGOs + SMEs",2,2
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + co-ops/HOAs + NGOs + SMEs + social housing",2,2
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + co-ops/HOAs + schools + SMEs",2,2
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + schools + NGOs + SMEs",2,2
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + NGOs",2,2
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + SMEs",2,2
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + co-ops/HOAs + NGOs + SMEs",2,2
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + schools + NGOs + SMEs",2,2
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + NGOs",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + co-ops/HOAs",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + co-ops/HOAs + NGOs",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + co-ops/HOAs + SMEs + social housing",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + co-ops/HOAs + schools + NGOs",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + landlords + tenants (direct) + co-ops/HOAs + schools + NGOs + SMEs + social housing + informal groups",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + NGOs + informal groups",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + NGOs + social housing + informal groups",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + SMEs + informal groups",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + co-ops/HOAs + NGOs + SMEs + informal groups",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + co-ops/HOAs + NGOs + informal groups",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + co-ops/HOAs + schools + NGOs + SMEs",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + informal groups",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + schools",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + schools + NGOs + SMEs + informal groups",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + schools + NGOs + social housing",1,1
+"Tenure & authority access","Direct tenant/broad pathway","homeowners + tenants (direct) + schools + SMEs",1,1
+"Tenure & authority access","Direct tenant/broad pathway","tenants (direct)",1,1
+"Tenure & authority access","Direct tenant/broad pathway","tenants (direct) + co-ops/HOAs + schools + SMEs",1,1
+"Tenure & authority access","Indeterminate","no actor documented",8,57.1
+"Tenure & authority access","Indeterminate","NGOs + informal groups",2,14.3
+"Tenure & authority access","Indeterminate","SMEs",2,14.3
+"Tenure & authority access","Indeterminate","NGOs",1,7.1
+"Tenure & authority access","Indeterminate","schools + NGOs + SMEs",1,7.1
+"Tenure & authority access","Owner-restricted pathway","homeowners",96,54.5
+"Tenure & authority access","Owner-restricted pathway","homeowners + SMEs",58,33
+"Tenure & authority access","Owner-restricted pathway","homeowners + NGOs + SMEs",6,3.4
+"Tenure & authority access","Owner-restricted pathway","homeowners + NGOs",5,2.8
+"Tenure & authority access","Owner-restricted pathway","homeowners + schools + SMEs",4,2.3
+"Tenure & authority access","Owner-restricted pathway","homeowners + NGOs + informal groups",2,1.1
+"Tenure & authority access","Owner-restricted pathway","homeowners + schools + NGOs",2,1.1
+"Tenure & authority access","Owner-restricted pathway","homeowners + schools",1,0.6
+"Tenure & authority access","Owner-restricted pathway","homeowners + schools + NGOs + SMEs",1,0.6
+"Tenure & authority access","Owner-restricted pathway","homeowners + schools + NGOs + SMEs + informal groups",1,0.6
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent)",31,14.6
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent)",28,13.1
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + SMEs",26,12.2
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + SMEs",14,6.6
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + SMEs",11,5.2
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs + social housing",9,4.2
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + NGOs + SMEs",8,3.8
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs",6,2.8
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + NGOs + SMEs + informal groups",5,2.3
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + NGOs + SMEs + social housing",4,1.9
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + SMEs",4,1.9
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + NGOs + SMEs",4,1.9
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + NGOs + SMEs",3,1.4
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + NGOs",3,1.4
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs",3,1.4
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs + social housing + informal groups",3,1.4
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + SMEs + social housing",3,1.4
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + schools + NGOs + SMEs",3,1.4
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + schools + SMEs",3,1.4
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + co-ops/HOAs + SMEs",3,1.4
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + schools + SMEs",3,1.4
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + NGOs + SMEs + social housing + informal groups",2,0.9
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + co-ops/HOAs",2,0.9
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs + social housing + informal groups",2,0.9
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + schools + NGOs + SMEs",2,0.9
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + schools + NGOs + SMEs + informal groups",2,0.9
+"Tenure & authority access","Permission-dependent pathway","homeowners",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + NGOs",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + NGOs",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + NGOs + SMEs + informal groups",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + NGOs + SMEs + social housing",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + SMEs + informal groups",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + SMEs + social housing",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs + informal groups",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + social housing",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + schools + social housing",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + co-ops/HOAs + social housing",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + schools + NGOs + SMEs + informal groups",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + schools + NGOs + SMEs + social housing",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + landlords + tenants (consent-dependent) + social housing",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + NGOs + SMEs + informal groups",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + NGOs + informal groups",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + co-ops/HOAs + NGOs",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + co-ops/HOAs + NGOs + SMEs",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + co-ops/HOAs + informal groups",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + co-ops/HOAs + schools + NGOs + SMEs",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + schools",1,0.5
+"Tenure & authority access","Permission-dependent pathway","homeowners + tenants (consent-dependent) + schools + NGOs",1,0.5
+"Tenure & authority access","Permission-dependent pathway","landlords + tenants (consent-dependent) + SMEs",1,0.5
+"Tenure & authority access","Permission-dependent pathway","landlords + tenants (consent-dependent) + schools + NGOs + SMEs",1,0.5
+"Tenure & authority access","Permission-dependent pathway","tenants (consent-dependent) + schools + NGOs + social housing + informal groups",1,0.5
+"Post-installation","No maintenance architecture documented","none documented",221,98.7
+"Post-installation","No maintenance architecture documented","guides",2,0.9
+"Post-installation","No maintenance architecture documented","helpdesk",1,0.4
+"Post-installation","Obligation only, bearer unclear","binding condition",7,100
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + guides",65,46.4
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + guides + site visits",14,10
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + guides + inspection reminders",12,8.6
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + guides + helpdesk",7,5
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + inspection reminders",6,4.3
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition",4,2.9
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + guides + helpdesk + site visits",3,2.1
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + guides + site visits + inspection reminders",3,2.1
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + helpdesk",3,2.1
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance costs covered",3,2.1
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance grant + guides + helpdesk",3,2.1
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance grant",2,1.4
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance grant + maintenance costs covered",2,1.4
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance grant + maintenance costs covered + guides",2,1.4
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + site visits",2,1.4
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + guides + helpdesk + site visits + inspection reminders",1,0.7
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance costs covered + guides",1,0.7
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance costs covered + guides + helpdesk + site visits",1,0.7
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance costs covered + guides + inspection reminders",1,0.7
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance grant + guides + helpdesk + site visits",1,0.7
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance grant + guides + site visits",1,0.7
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance grant + helpdesk",1,0.7
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance grant + maintenance costs covered + guides + helpdesk + site visits + inspection reminders",1,0.7
+"Post-installation","Responsibility + obligation + support","responsibility named + binding condition + maintenance grant + maintenance costs covered + helpdesk",1,0.7
+"Post-installation","Responsibility + obligation, no support","responsibility named + binding condition",119,99.2
+"Post-installation","Responsibility + obligation, no support","responsibility named + binding condition + guides",1,0.8
+"Post-installation","Responsibility + support, no obligation","responsibility named + guides",36,75
+"Post-installation","Responsibility + support, no obligation","responsibility named + guides + site visits",4,8.3
+"Post-installation","Responsibility + support, no obligation","responsibility named + guides + inspection reminders",2,4.2
+"Post-installation","Responsibility + support, no obligation","responsibility named + guides + helpdesk + site visits",1,2.1
+"Post-installation","Responsibility + support, no obligation","responsibility named + helpdesk",1,2.1
+"Post-installation","Responsibility + support, no obligation","responsibility named + maintenance costs covered",1,2.1
+"Post-installation","Responsibility + support, no obligation","responsibility named + maintenance grant + guides + site visits",1,2.1
+"Post-installation","Responsibility + support, no obligation","responsibility named + maintenance grant + helpdesk",1,2.1
+"Post-installation","Responsibility + support, no obligation","responsibility named + maintenance grant + maintenance costs covered + guides + helpdesk",1,2.1
+"Post-installation","Responsibility only","responsibility named",17,100
+"Post-installation","Support only, bearer unclear","guides",112,74.2
+"Post-installation","Support only, bearer unclear","guides + helpdesk",9,6
+"Post-installation","Support only, bearer unclear","guides + site visits",7,4.6
+"Post-installation","Support only, bearer unclear","binding condition + guides",4,2.6
+"Post-installation","Support only, bearer unclear","guides + helpdesk + site visits",3,2
+"Post-installation","Support only, bearer unclear","maintenance grant + guides + helpdesk",3,2
+"Post-installation","Support only, bearer unclear","helpdesk",2,1.3
+"Post-installation","Support only, bearer unclear","maintenance costs covered",2,1.3
+"Post-installation","Support only, bearer unclear","binding condition + guides + helpdesk",1,0.7
+"Post-installation","Support only, bearer unclear","binding condition + guides + site visits",1,0.7
+"Post-installation","Support only, bearer unclear","binding condition + maintenance grant",1,0.7
+"Post-installation","Support only, bearer unclear","binding condition + maintenance grant + maintenance costs covered",1,0.7
+"Post-installation","Support only, bearer unclear","helpdesk + site visits",1,0.7
+"Post-installation","Support only, bearer unclear","inspection reminders",1,0.7
+"Post-installation","Support only, bearer unclear","maintenance grant + maintenance costs covered",1,0.7
+"Post-installation","Support only, bearer unclear","none documented",1,0.7
+"Post-installation","Support only, bearer unclear","site visits",1,0.7
+"Monitoring","Feedback channel only","feedback channel",371,96.9
+"Monitoring","Feedback channel only","periodic review + feedback channel",12,3.1
+"Monitoring","Indeterminate","none documented",147,100
+"Monitoring","Indicators + review","published indicators + periodic review + feedback channel",16,88.9
+"Monitoring","Indicators + review","published indicators + periodic review",2,11.1
+"Monitoring","Published indicators/report","published indicators + feedback channel",108,70.6
+"Monitoring","Published indicators/report","published indicators",45,29.4
+"Monitoring","Review only","periodic review",4,100
+"Monitoring","Webpage reporting + feedback","feedback channel",2,100
+"Instrument package","Direct provision","discounted purchase",16,50
+"Instrument package","Direct provision","discounted purchase + in-kind provision",7,21.9
+"Instrument package","Direct provision","capital grant + discounted purchase",5,15.6
+"Instrument package","Direct provision","capital grant + discounted purchase + behavioural reward",1,3.1
+"Instrument package","Direct provision","capital grant + discounted purchase + in-kind provision",1,3.1
+"Instrument package","Direct provision","capital grant + in-kind provision",1,3.1
+"Instrument package","Direct provision","tax/fee rebate + discounted purchase",1,3.1
+"Instrument package","Direct provision + advice","discounted purchase + technical advice",53,37.9
+"Instrument package","Direct provision + advice","capital grant + discounted purchase + technical advice",20,14.3
+"Instrument package","Direct provision + advice","discounted purchase + technical advice + behavioural reward",17,12.1
+"Instrument package","Direct provision + advice","discounted purchase + in-kind provision + technical advice",10,7.1
+"Instrument package","Direct provision + advice","in-kind provision + technical advice",9,6.4
+"Instrument package","Direct provision + advice","capital grant + discounted purchase + in-kind provision + technical advice",6,4.3
+"Instrument package","Direct provision + advice","discounted purchase + in-kind provision + technical advice + behavioural reward",4,2.9
+"Instrument package","Direct provision + advice","tax/fee rebate + discounted purchase + technical advice",4,2.9
+"Instrument package","Direct provision + advice","capital grant + discounted purchase + technical advice + behavioural reward",3,2.1
+"Instrument package","Direct provision + advice","capital grant + in-kind provision + technical advice",3,2.1
+"Instrument package","Direct provision + advice","capital grant + tax/fee rebate + discounted purchase + technical advice",3,2.1
+"Instrument package","Direct provision + advice","capital grant + in-kind provision + technical advice + behavioural reward",2,1.4
+"Instrument package","Direct provision + advice","in-kind provision + technical advice + behavioural reward",2,1.4
+"Instrument package","Direct provision + advice","capital grant + loan + discounted purchase + technical advice",1,0.7
+"Instrument package","Direct provision + advice","capital grant + tax/fee rebate + discounted purchase + in-kind provision + technical advice",1,0.7
+"Instrument package","Direct provision + advice","capital grant + tax/fee rebate + in-kind provision + technical advice",1,0.7
+"Instrument package","Direct provision + advice","tax/fee rebate + discounted purchase + technical advice + behavioural reward",1,0.7
+"Instrument package","Financial + technical","capital grant + technical advice",297,77.5
+"Instrument package","Financial + technical","capital grant + technical advice + behavioural reward",30,7.8
+"Instrument package","Financial + technical","capital grant + tax/fee rebate + technical advice",27,7
+"Instrument package","Financial + technical","tax/fee rebate + technical advice",16,4.2
+"Instrument package","Financial + technical","tax/fee rebate + technical advice + behavioural reward",7,1.8
+"Instrument package","Financial + technical","capital grant + tax/fee rebate + technical advice + behavioural reward",5,1.3
+"Instrument package","Financial + technical","capital grant + loan + technical advice",1,0.3
+"Instrument package","Financial only","capital grant",117,88.6
+"Instrument package","Financial only","tax/fee rebate",5,3.8
+"Instrument package","Financial only","capital grant + behavioural reward",4,3
+"Instrument package","Financial only","capital grant + tax/fee rebate",3,2.3
+"Instrument package","Financial only","capital grant + loan",2,1.5
+"Instrument package","Financial only","tax/fee rebate + behavioural reward",1,0.8
+"Instrument package","Other/unclear","none documented",7,77.8
+"Instrument package","Other/unclear","behavioural reward",1,11.1
+"Instrument package","Other/unclear","loan + behavioural reward",1,11.1
+"Instrument package","Technical only","technical advice",10,90.9
+"Instrument package","Technical only","technical advice + behavioural reward",1,9.1
+"Measure portfolio","Building-integrated","green roofs + green facades",31,39.7
+"Measure portfolio","Building-integrated","green roofs",28,35.9
+"Measure portfolio","Building-integrated","green roofs + depaving / permeable",5,6.4
+"Measure portfolio","Building-integrated","green facades",4,5.1
+"Measure portfolio","Building-integrated","green facades + trees (pits)",4,5.1
+"Measure portfolio","Building-integrated","green roofs + rain barrels / cisterns",4,5.1
+"Measure portfolio","Building-integrated","green facades + depaving / permeable",1,1.3
+"Measure portfolio","Building-integrated","green roofs + infiltration systems",1,1.3
+"Measure portfolio","Ground + storage","infiltration systems + rain barrels / cisterns",41,26.6
+"Measure portfolio","Ground + storage","rain gardens + rain barrels / cisterns",12,7.8
+"Measure portfolio","Ground + storage","depaving / permeable + infiltration systems + rain barrels / cisterns",11,7.1
+"Measure portfolio","Ground + storage","rain gardens + depaving / permeable + rain barrels / cisterns + trees (pits)",9,5.8
+"Measure portfolio","Ground + storage","rain gardens + depaving / permeable + rain barrels / cisterns + trees (pits) + native / drought planting + turf replacement",9,5.8
+"Measure portfolio","Ground + storage","infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",7,4.5
+"Measure portfolio","Ground + storage","rain gardens + depaving / permeable + rain barrels / cisterns",7,4.5
+"Measure portfolio","Ground + storage","rain gardens + rain barrels / cisterns + native / drought planting + turf replacement",7,4.5
+"Measure portfolio","Ground + storage","garden ponds and swales + rain gardens + depaving / permeable + rain barrels / cisterns + trees (pits) + native / drought planting + turf replacement",4,2.6
+"Measure portfolio","Ground + storage","rain gardens + depaving / permeable + infiltration systems + rain barrels / cisterns",4,2.6
+"Measure portfolio","Ground + storage","rain gardens + depaving / permeable + rain barrels / cisterns + trees (pits) + native / drought planting",4,2.6
+"Measure portfolio","Ground + storage","rain gardens + depaving / permeable + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",3,1.9
+"Measure portfolio","Ground + storage","rain gardens + rain barrels / cisterns + trees (pits)",3,1.9
+"Measure portfolio","Ground + storage","rain gardens + rain barrels / cisterns + trees (pits) + native / drought planting",3,1.9
+"Measure portfolio","Ground + storage","depaving / permeable + rain barrels / cisterns",2,1.3
+"Measure portfolio","Ground + storage","depaving / permeable + rain barrels / cisterns + trees (pits) + native / drought planting + turf replacement",2,1.3
+"Measure portfolio","Ground + storage","garden ponds and swales + rain gardens + depaving / permeable + rain barrels / cisterns + trees (pits) + native / drought planting",2,1.3
+"Measure portfolio","Ground + storage","rain gardens + infiltration systems + rain barrels / cisterns",2,1.3
+"Measure portfolio","Ground + storage","depaving / permeable + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.6
+"Measure portfolio","Ground + storage","depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.6
+"Measure portfolio","Ground + storage","depaving / permeable + rain barrels / cisterns + native / drought planting + turf replacement",1,0.6
+"Measure portfolio","Ground + storage","depaving / permeable + rain barrels / cisterns + trees (pits)",1,0.6
+"Measure portfolio","Ground + storage","depaving / permeable + rain barrels / cisterns + trees (pits) + turf replacement",1,0.6
+"Measure portfolio","Ground + storage","garden ponds and swales + rain gardens + depaving / permeable + infiltration systems + rain barrels / cisterns",1,0.6
+"Measure portfolio","Ground + storage","garden ponds and swales + rain gardens + depaving / permeable + infiltration systems + rain barrels / cisterns + trees (pits) + native / drought planting",1,0.6
+"Measure portfolio","Ground + storage","garden ponds and swales + rain gardens + depaving / permeable + rain barrels / cisterns + native / drought planting",1,0.6
+"Measure portfolio","Ground + storage","garden ponds and swales + rain gardens + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.6
+"Measure portfolio","Ground + storage","garden ponds and swales + rain gardens + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + native / drought planting",1,0.6
+"Measure portfolio","Ground + storage","garden ponds and swales + rain gardens + infiltration systems + rain barrels / cisterns + trees (pits) + native / drought planting",1,0.6
+"Measure portfolio","Ground + storage","garden ponds and swales + rain gardens + rain barrels / cisterns + native / drought planting",1,0.6
+"Measure portfolio","Ground + storage","garden ponds and swales + rain gardens + rain barrels / cisterns + trees (pits) + native / drought planting",1,0.6
+"Measure portfolio","Ground + storage","rain gardens + depaving / permeable + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + native / drought planting",1,0.6
+"Measure portfolio","Ground + storage","rain gardens + depaving / permeable + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + turf replacement",1,0.6
+"Measure portfolio","Ground + storage","rain gardens + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.6
+"Measure portfolio","Ground + storage","rain gardens + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + trees (pits) + native / drought planting",1,0.6
+"Measure portfolio","Ground + storage","rain gardens + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.6
+"Measure portfolio","Ground + storage","rain gardens + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + trees (pits) + native / drought planting",1,0.6
+"Measure portfolio","Ground + storage","rain gardens + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.6
+"Measure portfolio","Ground + storage","rain gardens + rain barrels / cisterns + native / drought planting",1,0.6
+"Measure portfolio","Ground + storage","rain gardens + rain barrels / cisterns + trees (pits) + native / drought planting + turf replacement",1,0.6
+"Measure portfolio","Ground/infiltration","infiltration systems",6,13
+"Measure portfolio","Ground/infiltration","depaving / permeable",5,10.9
+"Measure portfolio","Ground/infiltration","depaving / permeable + native / drought planting + turf replacement",4,8.7
+"Measure portfolio","Ground/infiltration","rain gardens",3,6.5
+"Measure portfolio","Ground/infiltration","depaving / permeable + trees (pits) + native / drought planting + turf replacement",2,4.3
+"Measure portfolio","Ground/infiltration","rain gardens + depaving / permeable + trees (pits) + native / drought planting",2,4.3
+"Measure portfolio","Ground/infiltration","rain gardens + depaving / permeable + trees (pits) + native / drought planting + turf replacement",2,4.3
+"Measure portfolio","Ground/infiltration","rain gardens + downspout disconnection (to a vegetated or infiltrating receiver)",2,4.3
+"Measure portfolio","Ground/infiltration","rain gardens + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver)",2,4.3
+"Measure portfolio","Ground/infiltration","depaving / permeable + infiltration systems",1,2.2
+"Measure portfolio","Ground/infiltration","depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver)",1,2.2
+"Measure portfolio","Ground/infiltration","depaving / permeable + native / drought planting",1,2.2
+"Measure portfolio","Ground/infiltration","depaving / permeable + trees (pits)",1,2.2
+"Measure portfolio","Ground/infiltration","depaving / permeable + trees (pits) + native / drought planting",1,2.2
+"Measure portfolio","Ground/infiltration","depaving / permeable + turf replacement",1,2.2
+"Measure portfolio","Ground/infiltration","garden ponds and swales + rain gardens",1,2.2
+"Measure portfolio","Ground/infiltration","garden ponds and swales + rain gardens + depaving / permeable + trees (pits) + native / drought planting + turf replacement",1,2.2
+"Measure portfolio","Ground/infiltration","garden ponds and swales + rain gardens + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver)",1,2.2
+"Measure portfolio","Ground/infiltration","rain gardens + depaving / permeable",1,2.2
+"Measure portfolio","Ground/infiltration","rain gardens + depaving / permeable + infiltration systems",1,2.2
+"Measure portfolio","Ground/infiltration","rain gardens + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver)",1,2.2
+"Measure portfolio","Ground/infiltration","rain gardens + depaving / permeable + native / drought planting + turf replacement",1,2.2
+"Measure portfolio","Ground/infiltration","rain gardens + downspout disconnection (to a vegetated or infiltrating receiver) + native / drought planting",1,2.2
+"Measure portfolio","Ground/infiltration","rain gardens + infiltration systems",1,2.2
+"Measure portfolio","Ground/infiltration","rain gardens + native / drought planting + turf replacement",1,2.2
+"Measure portfolio","Ground/infiltration","rain gardens + trees (pits) + native / drought planting",1,2.2
+"Measure portfolio","Ground/infiltration","rain gardens + trees (pits) + native / drought planting + turf replacement",1,2.2
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable",13,10.5
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + rain barrels / cisterns",7,5.6
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + trees (pits)",5,4
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + trees (pits)",5,4
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + trees (pits) + native / drought planting",5,4
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + depaving / permeable + infiltration systems + rain barrels / cisterns",4,3.2
+"Measure portfolio","Mixed incl. building-integrated","green roofs + depaving / permeable + rain barrels / cisterns + trees (pits)",3,2.4
+"Measure portfolio","Mixed incl. building-integrated","green roofs + garden ponds and swales + rain gardens + depaving / permeable + infiltration systems + rain barrels / cisterns",3,2.4
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + rain barrels / cisterns + trees (pits)",3,2.4
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + rain gardens + depaving / permeable + rain barrels / cisterns + trees (pits)",3,2.4
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + trees (pits)",3,2.4
+"Measure portfolio","Mixed incl. building-integrated","green facades + depaving / permeable + trees (pits)",2,1.6
+"Measure portfolio","Mixed incl. building-integrated","green roofs + depaving / permeable + infiltration systems + rain barrels / cisterns",2,1.6
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + infiltration systems + rain barrels / cisterns",2,1.6
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + rain barrels / cisterns",2,1.6
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + rain barrels / cisterns + trees (pits)",2,1.6
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + rain gardens + depaving / permeable + infiltration systems + rain barrels / cisterns",2,1.6
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + rain gardens + depaving / permeable + infiltration systems + rain barrels / cisterns + trees (pits)",2,1.6
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + trees (pits) + native / drought planting",2,1.6
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + depaving / permeable",2,1.6
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + depaving / permeable + rain barrels / cisterns",2,1.6
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",2,1.6
+"Measure portfolio","Mixed incl. building-integrated","green facades + depaving / permeable + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green facades + depaving / permeable + trees (pits) + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green facades + rain barrels / cisterns + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green facades + rain gardens + rain barrels / cisterns",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green facades + rain gardens + trees (pits) + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + depaving / permeable + downspout disconnection (to a vegetated or infiltrating receiver)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + depaving / permeable + infiltration systems + rain barrels / cisterns + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + depaving / permeable + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + garden ponds and swales + depaving / permeable + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + garden ponds and swales + rain gardens + depaving / permeable + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + garden ponds and swales + rain gardens + depaving / permeable + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + garden ponds and swales + rain gardens + depaving / permeable + infiltration systems",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + garden ponds and swales + rain gardens + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + garden ponds and swales + rain gardens + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + garden ponds and swales + rain gardens + depaving / permeable + infiltration systems + rain barrels / cisterns + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + infiltration systems",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + infiltration systems + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + infiltration systems + rain barrels / cisterns + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + depaving / permeable + rain barrels / cisterns + trees (pits) + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + trees (pits) + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + garden ponds and swales + depaving / permeable",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + garden ponds and swales + depaving / permeable + infiltration systems + rain barrels / cisterns + trees (pits) + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + infiltration systems + rain barrels / cisterns",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + rain gardens + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + rain gardens + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + rain gardens + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + trees (pits) + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + rain gardens + depaving / permeable + infiltration systems + trees (pits) + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + rain gardens + depaving / permeable + rain barrels / cisterns",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + green facades + rain gardens + infiltration systems + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain barrels / cisterns + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + depaving / permeable + downspout disconnection (to a vegetated or infiltrating receiver)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + depaving / permeable + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + trees (pits) + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + depaving / permeable + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + depaving / permeable + rain barrels / cisterns + native / drought planting",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + depaving / permeable + rain barrels / cisterns + trees (pits)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + depaving / permeable + rain barrels / cisterns + trees (pits) + native / drought planting + turf replacement",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + infiltration systems + downspout disconnection (to a vegetated or infiltrating receiver)",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + infiltration systems + rain barrels / cisterns",1,0.8
+"Measure portfolio","Mixed incl. building-integrated","green roofs + rain gardens + rain barrels / cisterns",1,0.8
+"Measure portfolio","Other/single measure","native / drought planting + turf replacement",13,61.9
+"Measure portfolio","Other/single measure","native / drought planting",5,23.8
+"Measure portfolio","Other/single measure","turf replacement",3,14.3
+"Measure portfolio","Storage only","rain barrels / cisterns",198,77.6
+"Measure portfolio","Storage only","downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns",14,5.5
+"Measure portfolio","Storage only","rain barrels / cisterns + native / drought planting + turf replacement",13,5.1
+"Measure portfolio","Storage only","rain barrels / cisterns + trees (pits)",7,2.7
+"Measure portfolio","Storage only","rain barrels / cisterns + native / drought planting",6,2.4
+"Measure portfolio","Storage only","rain barrels / cisterns + turf replacement",6,2.4
+"Measure portfolio","Storage only","rain barrels / cisterns + trees (pits) + native / drought planting + turf replacement",4,1.6
+"Measure portfolio","Storage only","rain barrels / cisterns + trees (pits) + native / drought planting",3,1.2
+"Measure portfolio","Storage only","downspout disconnection (to a vegetated or infiltrating receiver) + rain barrels / cisterns + native / drought planting + turf replacement",1,0.4
+"Measure portfolio","Storage only","garden ponds and swales + rain barrels / cisterns + trees (pits)",1,0.4
+"Measure portfolio","Storage only","garden ponds and swales + rain barrels / cisterns + trees (pits) + native / drought planting + turf replacement",1,0.4
+"Measure portfolio","Storage only","rain barrels / cisterns + trees (pits) + turf replacement",1,0.4
+"Measure portfolio","Trees/planting only","trees (pits) + native / drought planting + turf replacement",16,64
+"Measure portfolio","Trees/planting only","trees (pits)",5,20
+"Measure portfolio","Trees/planting only","trees (pits) + native / drought planting",3,12
+"Measure portfolio","Trees/planting only","trees (pits) + turf replacement",1,4
+"Measure portfolio",NA,"none documented",4,100

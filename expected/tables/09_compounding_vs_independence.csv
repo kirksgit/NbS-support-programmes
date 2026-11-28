@@ -1,0 +1,13 @@
+"set","statistic","value"
+"Broad (5 documented weakness flags)","variance observed",1.59988532110092
+"Broad (5 documented weakness flags)","variance under independence",1.0525349469894
+"Broad (5 documented weakness flags)","share with >=3 observed",0.322935779816514
+"Broad (5 documented weakness flags)","share with >=3 independent",0.3132
+"Broad (5 documented weakness flags)","n components",5
+"Broad (5 documented weakness flags)","n records",545
+"Strict (7 confirmed-misfit components, complete cases)","variance observed",0.901677989382634
+"Strict (7 confirmed-misfit components, complete cases)","variance under independence",0.782100060012002
+"Strict (7 confirmed-misfit components, complete cases)","share with >=3 observed",0.257229832572298
+"Strict (7 confirmed-misfit components, complete cases)","share with >=3 independent",0.2248
+"Strict (7 confirmed-misfit components, complete cases)","n components",7
+"Strict (7 confirmed-misfit components, complete cases)","n records",657

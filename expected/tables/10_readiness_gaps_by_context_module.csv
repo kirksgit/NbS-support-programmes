@@ -1,0 +1,49 @@
+"requirement","n_applicable","documented","partial","misfit","indeterminate","pct_documented","context_module","n_programmes"
+"Hazard-responsive intervention portfolio",214,205,4,3,2,95.7943925233645,"Dense urban form",214
+"Relevant property-controller pathway",214,116,58,36,4,54.2056074766355,"Dense urban form",214
+"Tenant or collective route",210,168,0,0,4,80,"Dense urban form",214
+"Appropriate technical enablement",212,123,65,19,7,58.0188679245283,"Dense urban form",214
+"Financial mechanism suited to target group",214,44,18,147,5,20.5607476635514,"Dense urban form",214
+"Administrative guidance",209,77,0,0,5,36.8421052631579,"Dense urban form",214
+"Maintenance responsibility and support",214,21,58,134,0,9.81308411214953,"Dense urban form",214
+"Monitoring and review",214,73,0,0,0,34.1121495327103,"Dense urban form",214
+"Hazard-responsive intervention portfolio",263,254,5,2,2,96.5779467680608,"Renter-dominant tenure",263
+"Relevant property-controller pathway",263,129,75,55,4,49.0494296577947,"Renter-dominant tenure",263
+"Tenant or collective route",259,204,0,0,4,78.7644787644788,"Renter-dominant tenure",263
+"Appropriate technical enablement",261,166,79,12,6,63.6015325670498,"Renter-dominant tenure",263
+"Financial mechanism suited to target group",263,51,25,183,4,19.3916349809886,"Renter-dominant tenure",263
+"Administrative guidance",259,87,0,0,4,33.5907335907336,"Renter-dominant tenure",263
+"Maintenance responsibility and support",263,36,55,171,0,13.6882129277567,"Renter-dominant tenure",263
+"Monitoring and review",263,76,0,0,0,28.8973384030418,"Renter-dominant tenure",263
+"Hazard-responsive intervention portfolio",499,480,14,3,2,96.1923847695391,"Documented flood exposure",499
+"Relevant property-controller pathway",499,301,107,78,13,60.3206412825651,"Documented flood exposure",499
+"Tenant or collective route",486,360,0,0,13,74.0740740740741,"Documented flood exposure",499
+"Appropriate technical enablement",497,270,173,46,10,54.3259557344064,"Documented flood exposure",499
+"Financial mechanism suited to target group",499,111,34,343,11,22.2444889779559,"Documented flood exposure",499
+"Administrative guidance",490,165,0,0,9,33.6734693877551,"Documented flood exposure",499
+"Maintenance responsibility and support",499,52,97,350,0,10.4208416833667,"Documented flood exposure",499
+"Monitoring and review",499,117,0,0,0,23.4468937875751,"Documented flood exposure",499
+"Hazard-responsive intervention portfolio",222,209,7,3,3,94.1441441441441,"Documented heat exposure",222
+"Relevant property-controller pathway",222,118,71,29,4,53.1531531531532,"Documented heat exposure",222
+"Tenant or collective route",218,179,0,0,4,82.1100917431193,"Documented heat exposure",222
+"Appropriate technical enablement",219,127,78,7,10,57.9908675799087,"Documented heat exposure",222
+"Financial mechanism suited to target group",222,28,19,169,6,12.6126126126126,"Documented heat exposure",222
+"Administrative guidance",219,73,0,0,3,33.3333333333333,"Documented heat exposure",222
+"Maintenance responsibility and support",222,30,31,160,0,13.5135135135135,"Documented heat exposure",222
+"Monitoring and review",222,62,0,0,0,27.9279279279279,"Documented heat exposure",222
+"Hazard-responsive intervention portfolio",231,222,5,3,1,96.1038961038961,"Arid / water-stressed",231
+"Relevant property-controller pathway",231,128,60,40,3,55.4112554112554,"Arid / water-stressed",231
+"Tenant or collective route",228,165,0,0,3,72.3684210526316,"Arid / water-stressed",231
+"Appropriate technical enablement",230,131,83,13,4,56.9565217391304,"Arid / water-stressed",231
+"Financial mechanism suited to target group",231,38,23,164,6,16.4502164502165,"Arid / water-stressed",231
+"Administrative guidance",227,85,0,0,4,37.4449339207048,"Arid / water-stressed",231
+"Maintenance responsibility and support",231,24,31,176,0,10.3896103896104,"Arid / water-stressed",231
+"Monitoring and review",231,49,0,0,0,21.2121212121212,"Arid / water-stressed",231
+"Hazard-responsive intervention portfolio",37,37,0,0,0,100,"Large city (1M+)",37
+"Relevant property-controller pathway",37,24,8,5,0,64.8648648648649,"Large city (1M+)",37
+"Tenant or collective route",37,32,0,0,0,86.4864864864865,"Large city (1M+)",37
+"Appropriate technical enablement",37,26,9,2,0,70.2702702702703,"Large city (1M+)",37
+"Financial mechanism suited to target group",37,5,1,29,2,13.5135135135135,"Large city (1M+)",37
+"Administrative guidance",35,11,0,0,2,31.4285714285714,"Large city (1M+)",37
+"Maintenance responsibility and support",37,6,12,19,0,16.2162162162162,"Large city (1M+)",37
+"Monitoring and review",37,14,0,0,0,37.8378378378378,"Large city (1M+)",37

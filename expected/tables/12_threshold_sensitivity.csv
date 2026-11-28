@@ -1,0 +1,8 @@
+"baseline_variable","alternative_rule","n_compared","n_changed","pct_changed","pct_fit_baseline","pct_fit_alternative"
+"eco_fit","D1: multi-objective programmes need a portfolio as wide as their objective count (Zheng 2021; Kumar 2024)",707,88,12.4,96,83.6
+"access_fit","D2: consent-dependent tenant route counts as fit (Astmarsson 2013; Snep 2023)",707,153,21.6,59.8,81.5
+"access_fit","D2: owner-only design in renter-majority cities = misfit (Pellerey 2026; Matsler 2023)",707,0,0,59.8,59.8
+"tech_fit","D3a: design advice required for every demand class (Nawrath 2026; Gunawardena 2020)",703,209,29.7,55.8,75.5
+"fit_D3c","D3c: both cores AND a widening provision (Matsler 2023 equity scan)",707,294,41.6,34.7,32.4
+"steward_fit","D4a DECOMPOSITION (not a rival rule): how much of the baseline rests on CASH rather than in-kind or technical support (Toxopeus 2021; Nawrath 2026)",707,570,80.6,10,3.4
+"fit_D4b","D4b: webpage summaries do not count as a persistence check (Holscher 2023)",707,599,84.7,24.2,13

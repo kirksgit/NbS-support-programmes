@@ -1,0 +1,3 @@
+"case_id","action","with_case","evidence"
+170,"join",148,"Same programme: both records name GRÜN hoch 3 (Dächer, Fassaden, Höfe) run by the Stadt Köln Umwelt- und Verbraucherschutzamt; the URL and name keys missed it because the two records cite different pages and word the name differently"
+686,"separate",499,"Different programmes of one utility: the Alameda County Water District Rain Barrel Rebate (case 686) and its lawn replacement rebate (case 499) share only the ACWD rebates page, which the URL key read as one programme"

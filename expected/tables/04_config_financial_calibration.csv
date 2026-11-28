@@ -1,0 +1,127 @@
+"disbursement","incentive_basis","coverage_scope","eligible_costs","n","pct"
+"Reimbursement","% of eligible costs","Partial/capped","installation",107,15.1
+"Reimbursement","Custom/project-specific","Partial/capped","installation",67,9.5
+"Reimbursement","Per m2/unit","Partial/capped","installation",67,9.5
+"Reimbursement","Flat per intervention","Partial/capped","installation",36,5.1
+"Reimbursement","% of eligible costs","Partial/capped","none documented",30,4.2
+"Upfront/vendor","Flat per intervention","Partial/capped","none documented",24,3.4
+"Reimbursement","% of eligible costs","Partial/capped","design + installation",21,3
+"Reimbursement","Per m2/unit","Partial/capped","design + installation",18,2.5
+"Upfront/vendor","Flat per intervention","Partial/capped","installation",15,2.1
+"Upfront/vendor","Flat per intervention","Scope unclear","none documented",15,2.1
+"Reimbursement","Flat per intervention","Partial/capped","none documented",14,2
+"Reimbursement","Custom/project-specific","Partial/capped","design + installation",13,1.8
+"Reimbursement","Per m2/unit","Partial/capped","none documented",13,1.8
+"Reimbursement","unparsed","Partial/capped","installation",11,1.6
+"unparsed","unparsed","not stated","none documented",11,1.6
+"Upfront/vendor","Custom/project-specific","Partial/capped","installation",10,1.4
+"Reimbursement","% of eligible costs","Partial/capped","design + installation + maintenance",9,1.3
+"Reimbursement","unparsed","Partial/capped","none documented",9,1.3
+"unparsed","% of eligible costs","Partial/capped","installation",9,1.3
+"Reimbursement","Per m2/unit","Scope unclear","installation",8,1.1
+"Upfront/vendor","Per m2/unit","Scope unclear","none documented",8,1.1
+"Reimbursement","Custom/project-specific","Scope unclear","installation",7,1
+"Fiscal credit","% of eligible costs","Partial/capped","none documented",6,0.8
+"Reimbursement","% of eligible costs","Scope unclear","installation",6,0.8
+"Reimbursement","Custom/project-specific","Partial/capped","none documented",6,0.8
+"Upfront/vendor","Flat per intervention","Scope unclear","installation",5,0.7
+"Fiscal credit","% of eligible costs","Partial/capped","installation",4,0.6
+"Reimbursement","Per m2/unit","not stated","installation",4,0.6
+"Reimbursement","Per m2/unit","not stated","none documented",4,0.6
+"Upfront/vendor","Per m2/unit","Partial/capped","none documented",4,0.6
+"Upfront/vendor","unparsed","not stated","none documented",4,0.6
+"unparsed","Flat per intervention","Scope unclear","none documented",4,0.6
+"unparsed","unparsed","Partial/capped","installation",4,0.6
+"Fiscal credit","Custom/project-specific","Partial/capped","none documented",3,0.4
+"Fiscal credit","unparsed","Partial/capped","none documented",3,0.4
+"Milestone","Custom/project-specific","Partial/capped","design + installation",3,0.4
+"Milestone","Per m2/unit","Partial/capped","design + installation",3,0.4
+"Reimbursement","% of eligible costs","Partial/capped","installation + maintenance",3,0.4
+"Reimbursement","Flat per intervention","Scope unclear","installation",3,0.4
+"Reimbursement","Flat per intervention","Scope unclear","none documented",3,0.4
+"Upfront/vendor","% of eligible costs","Partial/capped","none documented",3,0.4
+"Upfront/vendor","unparsed","Partial/capped","installation",3,0.4
+"Upfront/vendor","unparsed","Scope unclear","none documented",3,0.4
+"unparsed","Custom/project-specific","Partial/capped","installation",3,0.4
+"Fiscal credit","% of eligible costs","Scope unclear","none documented",2,0.3
+"Fiscal credit","Custom/project-specific","Partial/capped","installation",2,0.3
+"Fiscal credit","Custom/project-specific","Scope unclear","none documented",2,0.3
+"Milestone","Custom/project-specific","Partial/capped","none documented",2,0.3
+"Reimbursement","% of eligible costs","Partial/capped","design + installation + permitting + maintenance + monitoring",2,0.3
+"Reimbursement","% of eligible costs","Scope unclear","none documented",2,0.3
+"Reimbursement","Custom/project-specific","Full","installation",2,0.3
+"Reimbursement","Custom/project-specific","Partial/capped","design + installation + permitting",2,0.3
+"Reimbursement","Flat per intervention","Partial/capped","design + installation",2,0.3
+"Reimbursement","unparsed","Scope unclear","installation",2,0.3
+"Upfront/vendor","Flat per intervention","not stated","none documented",2,0.3
+"Upfront/vendor","unparsed","Partial/capped","design + installation",2,0.3
+"Upfront/vendor","unparsed","Partial/capped","none documented",2,0.3
+"unparsed","% of eligible costs","Partial/capped","none documented",2,0.3
+"unparsed","Flat per intervention","Partial/capped","installation",2,0.3
+"unparsed","Flat per intervention","Partial/capped","none documented",2,0.3
+"unparsed","unparsed","Partial/capped","design",2,0.3
+"unparsed","unparsed","Partial/capped","none documented",2,0.3
+"unparsed","unparsed","Scope unclear","installation",2,0.3
+"Fiscal credit","% of eligible costs","Partial/capped","design + installation + permitting + maintenance + monitoring",1,0.1
+"Fiscal credit","% of eligible costs","not stated","none documented",1,0.1
+"Fiscal credit","Custom/project-specific","Partial/capped","installation + maintenance",1,0.1
+"Fiscal credit","Custom/project-specific","not stated","installation + maintenance + monitoring",1,0.1
+"Fiscal credit","Flat per intervention","Partial/capped","none documented",1,0.1
+"Fiscal credit","Flat per intervention","Scope unclear","installation",1,0.1
+"Fiscal credit","Flat per intervention","Scope unclear","maintenance",1,0.1
+"Fiscal credit","Per m2/unit","Scope unclear","none documented",1,0.1
+"Fiscal credit","unparsed","Partial/capped","installation",1,0.1
+"Milestone","% of eligible costs","Partial/capped","installation",1,0.1
+"Milestone","Custom/project-specific","Partial/capped","design + installation + maintenance",1,0.1
+"Milestone","Custom/project-specific","Partial/capped","design + installation + permitting + maintenance",1,0.1
+"Milestone","Custom/project-specific","Scope unclear","installation + permitting",1,0.1
+"Milestone","Flat per intervention","Partial/capped","installation",1,0.1
+"Milestone","Per m2/unit","Partial/capped","installation",1,0.1
+"Milestone","unparsed","Partial/capped","none documented",1,0.1
+"Reimbursement","% of eligible costs","Full","installation",1,0.1
+"Reimbursement","% of eligible costs","Scope unclear","design + installation",1,0.1
+"Reimbursement","% of eligible costs","Scope unclear","design + installation + maintenance",1,0.1
+"Reimbursement","% of eligible costs","not stated","installation + maintenance",1,0.1
+"Reimbursement","% of eligible costs","not stated","none documented",1,0.1
+"Reimbursement","Custom/project-specific","Partial/capped","design",1,0.1
+"Reimbursement","Custom/project-specific","Partial/capped","design + installation + maintenance + monitoring",1,0.1
+"Reimbursement","Custom/project-specific","Partial/capped","design + installation + monitoring",1,0.1
+"Reimbursement","Custom/project-specific","Partial/capped","installation + permitting",1,0.1
+"Reimbursement","Custom/project-specific","Scope unclear","design + installation + maintenance",1,0.1
+"Reimbursement","Custom/project-specific","Scope unclear","none documented",1,0.1
+"Reimbursement","Custom/project-specific","not stated","none documented",1,0.1
+"Reimbursement","Flat per intervention","Partial/capped","design + installation + permitting",1,0.1
+"Reimbursement","Flat per intervention","Partial/capped","design + installation + permitting + maintenance + monitoring",1,0.1
+"Reimbursement","Flat per intervention","Partial/capped","design + maintenance",1,0.1
+"Reimbursement","Flat per intervention","not stated","installation",1,0.1
+"Reimbursement","Flat per intervention","not stated","none documented",1,0.1
+"Reimbursement","Per m2/unit","Partial/capped","design + installation + maintenance",1,0.1
+"Reimbursement","Per m2/unit","Partial/capped","design + installation + permitting",1,0.1
+"Reimbursement","Per m2/unit","Scope unclear","installation + permitting",1,0.1
+"Reimbursement","Per m2/unit","Scope unclear","none documented",1,0.1
+"Reimbursement","unparsed","Full","none documented",1,0.1
+"Reimbursement","unparsed","Partial/capped","design + installation",1,0.1
+"Reimbursement","unparsed","Partial/capped","design + maintenance",1,0.1
+"Reimbursement","unparsed","Partial/capped","installation + maintenance",1,0.1
+"Reimbursement","unparsed","Scope unclear","none documented",1,0.1
+"Reimbursement","unparsed","not stated","installation",1,0.1
+"Reimbursement","unparsed","not stated","none documented",1,0.1
+"Upfront/vendor","% of eligible costs","Partial/capped","design + installation",1,0.1
+"Upfront/vendor","% of eligible costs","Partial/capped","installation",1,0.1
+"Upfront/vendor","% of eligible costs","Scope unclear","design + installation + permitting",1,0.1
+"Upfront/vendor","% of eligible costs","Scope unclear","none documented",1,0.1
+"Upfront/vendor","Custom/project-specific","Partial/capped","installation + permitting",1,0.1
+"Upfront/vendor","Custom/project-specific","Partial/capped","permitting",1,0.1
+"Upfront/vendor","Custom/project-specific","Scope unclear","design + installation",1,0.1
+"Upfront/vendor","Custom/project-specific","Scope unclear","installation",1,0.1
+"Upfront/vendor","Flat per intervention","Partial/capped","installation + maintenance",1,0.1
+"Upfront/vendor","Per m2/unit","Partial/capped","design + installation",1,0.1
+"Upfront/vendor","Per m2/unit","Partial/capped","installation",1,0.1
+"unparsed","% of eligible costs","Partial/capped","design + installation",1,0.1
+"unparsed","Custom/project-specific","Partial/capped","none documented",1,0.1
+"unparsed","Custom/project-specific","Scope unclear","installation",1,0.1
+"unparsed","Custom/project-specific","Scope unclear","none documented",1,0.1
+"unparsed","Custom/project-specific","not stated","installation",1,0.1
+"unparsed","Flat per intervention","not stated","none documented",1,0.1
+"unparsed","Per m2/unit","not stated","none documented",1,0.1
+"unparsed","unparsed","Scope unclear","none documented",1,0.1

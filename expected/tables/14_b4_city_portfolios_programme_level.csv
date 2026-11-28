@@ -1,0 +1,424 @@
+"country_mod","city","programme","dim","covered","complementarity","n_prog","dup"
+"Other (pooled)","Vienna","WieNeu+ Hernals / Grätzlmarie - Klimafitte Innenhöfe","Roof or facade measures",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Wien Begrünungsförderung / Entsiegelung und Begrünung","Roof or facade measures",FALSE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Förderung für Dachbegrünung und Fassadenbegrünung","Roof or facade measures",TRUE,0.888888888888889,3,0.529411764705882
+"Canada","Montréal","RénoPlex","Roof or facade measures",TRUE,0.777777777777778,2,0.125
+"Canada","Montréal","Programme baril récupérateur d’eau de pluie / Programmes verts Saint-Laurent","Roof or facade measures",FALSE,0.777777777777778,2,0.125
+"France","Lyon","Jardins de rue","Roof or facade measures",TRUE,0.888888888888889,3,0.529411764705882
+"Germany","Hamburg","RISA-Förderprogramm ""Mach dein Grundstück regenfit!""","Roof or facade measures",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Förderprogramm Dachbegrünung / Gebäudebegrünung","Roof or facade measures",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Hamburger Gründachförderung / Förderung Grüner Fassaden","Roof or facade measures",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Stuttgart","Stuttgarter Grünprogramm","Roof or facade measures",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Schwammstadt / ELKA-Förderung in Witten","Roof or facade measures",TRUE,0.777777777777778,2,0.461538461538462
+"Other (pooled)","Budapest","Égig Érő Fű","Roof or facade measures",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Kispest esővízgyűjtő program","Roof or facade measures",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Csapadékvízgyűjtő edény igénylésének eljárása","Roof or facade measures",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Ingyenes esővízgyűjtő edények kerületieknek / Free rainwater containers for district residents","Roof or facade measures",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Esővízgyűjtő tartályok biztosítása a lakosság részére","Roof or facade measures",FALSE,0.888888888888889,5,0.6
+"Japan","Yokohama","横浜市雨水貯留タンク設置助成制度 / Yokohama rainwater storage tank subsidy","Roof or facade measures",FALSE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","Publicly Accessible Private Green Space Creation Support Program","Roof or facade measures",TRUE,0.888888888888889,2,0.272727272727273
+"United States","Philadelphia","Philadelphia Rain Check","Roof or facade measures",FALSE,0.777777777777778,2,0.363636363636364
+"United States","Lynchburg","Stormwater Utility Credit Program","Roof or facade measures",FALSE,0.777777777777778,2,0.222222222222222
+"United States","New York City","Green Infrastructure Grant Program","Roof or facade measures",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","Green Roof Tax Abatement","Roof or facade measures",TRUE,0.777777777777778,2,0.695652173913043
+"United States","Philadelphia","Stormwater Grants","Roof or facade measures",TRUE,0.777777777777778,2,0.363636363636364
+"United States","New York City","Green Infrastructure Grant Program","Roof or facade measures",TRUE,0.777777777777778,2,0.695652173913043
+"United States","San Antonio","SAWS Rainwater Harvesting Program","Roof or facade measures",FALSE,0.555555555555556,2,0.375
+"United States","San Antonio","SAWS WaterSaver Landscape Coupon","Roof or facade measures",FALSE,0.555555555555556,2,0.375
+"United States","New York City","Green Infrastructure Grant Program","Roof or facade measures",TRUE,0.777777777777778,2,0.695652173913043
+"United States","West Hollywood","Grass Replacement Rebate pathway","Roof or facade measures",FALSE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","West Hollywood Rain Barrel Program","Roof or facade measures",FALSE,0.555555555555556,2,0.285714285714286
+"Germany","Stuttgart","Förderprogramm Urbane Gärten","Roof or facade measures",FALSE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Niederschlagswassergebühr: Gebührenminderung durch Entsiegelung, Abkopplung, Rückhaltung und Versickerung [Witten]","Roof or facade measures",FALSE,0.777777777777778,2,0.461538461538462
+"United States","Lynchburg","Rain Barrel Workshop Program","Roof or facade measures",FALSE,0.777777777777778,2,0.222222222222222
+"France","Lyon","Jardins partagés et initiatives d’agriculture urbaine","Roof or facade measures",FALSE,0.888888888888889,3,0.529411764705882
+"France","Lyon","Appel à projets Renaturons Lyon - chantiers participatifs et cogestion","Roof or facade measures",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","WieNeu+ Hernals / Grätzlmarie - Klimafitte Innenhöfe","Ground or subsurface measures",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Wien Begrünungsförderung / Entsiegelung und Begrünung","Ground or subsurface measures",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Förderung für Dachbegrünung und Fassadenbegrünung","Ground or subsurface measures",TRUE,0.888888888888889,3,0.529411764705882
+"Canada","Montréal","RénoPlex","Ground or subsurface measures",TRUE,0.777777777777778,2,0.125
+"Canada","Montréal","Programme baril récupérateur d’eau de pluie / Programmes verts Saint-Laurent","Ground or subsurface measures",FALSE,0.777777777777778,2,0.125
+"France","Lyon","Jardins de rue","Ground or subsurface measures",TRUE,0.888888888888889,3,0.529411764705882
+"Germany","Hamburg","RISA-Förderprogramm ""Mach dein Grundstück regenfit!""","Ground or subsurface measures",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Förderprogramm Dachbegrünung / Gebäudebegrünung","Ground or subsurface measures",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Hamburger Gründachförderung / Förderung Grüner Fassaden","Ground or subsurface measures",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Stuttgart","Stuttgarter Grünprogramm","Ground or subsurface measures",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Schwammstadt / ELKA-Förderung in Witten","Ground or subsurface measures",TRUE,0.777777777777778,2,0.461538461538462
+"Other (pooled)","Budapest","Égig Érő Fű","Ground or subsurface measures",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Kispest esővízgyűjtő program","Ground or subsurface measures",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Csapadékvízgyűjtő edény igénylésének eljárása","Ground or subsurface measures",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Ingyenes esővízgyűjtő edények kerületieknek / Free rainwater containers for district residents","Ground or subsurface measures",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Esővízgyűjtő tartályok biztosítása a lakosság részére","Ground or subsurface measures",FALSE,0.888888888888889,5,0.6
+"Japan","Yokohama","横浜市雨水貯留タンク設置助成制度 / Yokohama rainwater storage tank subsidy","Ground or subsurface measures",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","Publicly Accessible Private Green Space Creation Support Program","Ground or subsurface measures",FALSE,0.888888888888889,2,0.272727272727273
+"United States","Philadelphia","Philadelphia Rain Check","Ground or subsurface measures",TRUE,0.777777777777778,2,0.363636363636364
+"United States","Lynchburg","Stormwater Utility Credit Program","Ground or subsurface measures",TRUE,0.777777777777778,2,0.222222222222222
+"United States","New York City","Green Infrastructure Grant Program","Ground or subsurface measures",FALSE,0.777777777777778,2,0.695652173913043
+"United States","New York City","Green Roof Tax Abatement","Ground or subsurface measures",FALSE,0.777777777777778,2,0.695652173913043
+"United States","Philadelphia","Stormwater Grants","Ground or subsurface measures",TRUE,0.777777777777778,2,0.363636363636364
+"United States","New York City","Green Infrastructure Grant Program","Ground or subsurface measures",FALSE,0.777777777777778,2,0.695652173913043
+"United States","San Antonio","SAWS Rainwater Harvesting Program","Ground or subsurface measures",TRUE,0.555555555555556,2,0.375
+"United States","San Antonio","SAWS WaterSaver Landscape Coupon","Ground or subsurface measures",FALSE,0.555555555555556,2,0.375
+"United States","New York City","Green Infrastructure Grant Program","Ground or subsurface measures",TRUE,0.777777777777778,2,0.695652173913043
+"United States","West Hollywood","Grass Replacement Rebate pathway","Ground or subsurface measures",TRUE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","West Hollywood Rain Barrel Program","Ground or subsurface measures",FALSE,0.555555555555556,2,0.285714285714286
+"Germany","Stuttgart","Förderprogramm Urbane Gärten","Ground or subsurface measures",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Niederschlagswassergebühr: Gebührenminderung durch Entsiegelung, Abkopplung, Rückhaltung und Versickerung [Witten]","Ground or subsurface measures",TRUE,0.777777777777778,2,0.461538461538462
+"United States","Lynchburg","Rain Barrel Workshop Program","Ground or subsurface measures",FALSE,0.777777777777778,2,0.222222222222222
+"France","Lyon","Jardins partagés et initiatives d’agriculture urbaine","Ground or subsurface measures",FALSE,0.888888888888889,3,0.529411764705882
+"France","Lyon","Appel à projets Renaturons Lyon - chantiers participatifs et cogestion","Ground or subsurface measures",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","WieNeu+ Hernals / Grätzlmarie - Klimafitte Innenhöfe","Storage or trees",FALSE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Wien Begrünungsförderung / Entsiegelung und Begrünung","Storage or trees",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Förderung für Dachbegrünung und Fassadenbegrünung","Storage or trees",FALSE,0.888888888888889,3,0.529411764705882
+"Canada","Montréal","RénoPlex","Storage or trees",FALSE,0.777777777777778,2,0.125
+"Canada","Montréal","Programme baril récupérateur d’eau de pluie / Programmes verts Saint-Laurent","Storage or trees",TRUE,0.777777777777778,2,0.125
+"France","Lyon","Jardins de rue","Storage or trees",TRUE,0.888888888888889,3,0.529411764705882
+"Germany","Hamburg","RISA-Förderprogramm ""Mach dein Grundstück regenfit!""","Storage or trees",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Förderprogramm Dachbegrünung / Gebäudebegrünung","Storage or trees",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Hamburger Gründachförderung / Förderung Grüner Fassaden","Storage or trees",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Stuttgart","Stuttgarter Grünprogramm","Storage or trees",FALSE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Schwammstadt / ELKA-Förderung in Witten","Storage or trees",TRUE,0.777777777777778,2,0.461538461538462
+"Other (pooled)","Budapest","Égig Érő Fű","Storage or trees",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Kispest esővízgyűjtő program","Storage or trees",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Csapadékvízgyűjtő edény igénylésének eljárása","Storage or trees",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Ingyenes esővízgyűjtő edények kerületieknek / Free rainwater containers for district residents","Storage or trees",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Esővízgyűjtő tartályok biztosítása a lakosság részére","Storage or trees",TRUE,0.888888888888889,5,0.6
+"Japan","Yokohama","横浜市雨水貯留タンク設置助成制度 / Yokohama rainwater storage tank subsidy","Storage or trees",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","Publicly Accessible Private Green Space Creation Support Program","Storage or trees",FALSE,0.888888888888889,2,0.272727272727273
+"United States","Philadelphia","Philadelphia Rain Check","Storage or trees",TRUE,0.777777777777778,2,0.363636363636364
+"United States","Lynchburg","Stormwater Utility Credit Program","Storage or trees",TRUE,0.777777777777778,2,0.222222222222222
+"United States","New York City","Green Infrastructure Grant Program","Storage or trees",FALSE,0.777777777777778,2,0.695652173913043
+"United States","New York City","Green Roof Tax Abatement","Storage or trees",FALSE,0.777777777777778,2,0.695652173913043
+"United States","Philadelphia","Stormwater Grants","Storage or trees",TRUE,0.777777777777778,2,0.363636363636364
+"United States","New York City","Green Infrastructure Grant Program","Storage or trees",FALSE,0.777777777777778,2,0.695652173913043
+"United States","San Antonio","SAWS Rainwater Harvesting Program","Storage or trees",TRUE,0.555555555555556,2,0.375
+"United States","San Antonio","SAWS WaterSaver Landscape Coupon","Storage or trees",TRUE,0.555555555555556,2,0.375
+"United States","New York City","Green Infrastructure Grant Program","Storage or trees",FALSE,0.777777777777778,2,0.695652173913043
+"United States","West Hollywood","Grass Replacement Rebate pathway","Storage or trees",TRUE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","West Hollywood Rain Barrel Program","Storage or trees",TRUE,0.555555555555556,2,0.285714285714286
+"Germany","Stuttgart","Förderprogramm Urbane Gärten","Storage or trees",FALSE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Niederschlagswassergebühr: Gebührenminderung durch Entsiegelung, Abkopplung, Rückhaltung und Versickerung [Witten]","Storage or trees",TRUE,0.777777777777778,2,0.461538461538462
+"United States","Lynchburg","Rain Barrel Workshop Program","Storage or trees",TRUE,0.777777777777778,2,0.222222222222222
+"France","Lyon","Jardins partagés et initiatives d’agriculture urbaine","Storage or trees",FALSE,0.888888888888889,3,0.529411764705882
+"France","Lyon","Appel à projets Renaturons Lyon - chantiers participatifs et cogestion","Storage or trees",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","WieNeu+ Hernals / Grätzlmarie - Klimafitte Innenhöfe","Controller route",FALSE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Wien Begrünungsförderung / Entsiegelung und Begrünung","Controller route",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Förderung für Dachbegrünung und Fassadenbegrünung","Controller route",TRUE,0.888888888888889,3,0.529411764705882
+"Canada","Montréal","RénoPlex","Controller route",TRUE,0.777777777777778,2,0.125
+"Canada","Montréal","Programme baril récupérateur d’eau de pluie / Programmes verts Saint-Laurent","Controller route",FALSE,0.777777777777778,2,0.125
+"France","Lyon","Jardins de rue","Controller route",FALSE,0.888888888888889,3,0.529411764705882
+"Germany","Hamburg","RISA-Förderprogramm ""Mach dein Grundstück regenfit!""","Controller route",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Förderprogramm Dachbegrünung / Gebäudebegrünung","Controller route",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Hamburger Gründachförderung / Förderung Grüner Fassaden","Controller route",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Stuttgart","Stuttgarter Grünprogramm","Controller route",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Schwammstadt / ELKA-Förderung in Witten","Controller route",TRUE,0.777777777777778,2,0.461538461538462
+"Other (pooled)","Budapest","Égig Érő Fű","Controller route",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Kispest esővízgyűjtő program","Controller route",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Csapadékvízgyűjtő edény igénylésének eljárása","Controller route",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Ingyenes esővízgyűjtő edények kerületieknek / Free rainwater containers for district residents","Controller route",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Esővízgyűjtő tartályok biztosítása a lakosság részére","Controller route",TRUE,0.888888888888889,5,0.6
+"Japan","Yokohama","横浜市雨水貯留タンク設置助成制度 / Yokohama rainwater storage tank subsidy","Controller route",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","Publicly Accessible Private Green Space Creation Support Program","Controller route",TRUE,0.888888888888889,2,0.272727272727273
+"United States","Philadelphia","Philadelphia Rain Check","Controller route",FALSE,0.777777777777778,2,0.363636363636364
+"United States","Lynchburg","Stormwater Utility Credit Program","Controller route",TRUE,0.777777777777778,2,0.222222222222222
+"United States","New York City","Green Infrastructure Grant Program","Controller route",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","Green Roof Tax Abatement","Controller route",TRUE,0.777777777777778,2,0.695652173913043
+"United States","Philadelphia","Stormwater Grants","Controller route",TRUE,0.777777777777778,2,0.363636363636364
+"United States","New York City","Green Infrastructure Grant Program","Controller route",TRUE,0.777777777777778,2,0.695652173913043
+"United States","San Antonio","SAWS Rainwater Harvesting Program","Controller route",FALSE,0.555555555555556,2,0.375
+"United States","San Antonio","SAWS WaterSaver Landscape Coupon","Controller route",FALSE,0.555555555555556,2,0.375
+"United States","New York City","Green Infrastructure Grant Program","Controller route",TRUE,0.777777777777778,2,0.695652173913043
+"United States","West Hollywood","Grass Replacement Rebate pathway","Controller route",FALSE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","West Hollywood Rain Barrel Program","Controller route",FALSE,0.555555555555556,2,0.285714285714286
+"Germany","Stuttgart","Förderprogramm Urbane Gärten","Controller route",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Niederschlagswassergebühr: Gebührenminderung durch Entsiegelung, Abkopplung, Rückhaltung und Versickerung [Witten]","Controller route",TRUE,0.777777777777778,2,0.461538461538462
+"United States","Lynchburg","Rain Barrel Workshop Program","Controller route",FALSE,0.777777777777778,2,0.222222222222222
+"France","Lyon","Jardins partagés et initiatives d’agriculture urbaine","Controller route",FALSE,0.888888888888889,3,0.529411764705882
+"France","Lyon","Appel à projets Renaturons Lyon - chantiers participatifs et cogestion","Controller route",FALSE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","WieNeu+ Hernals / Grätzlmarie - Klimafitte Innenhöfe","Direct tenant route",FALSE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Wien Begrünungsförderung / Entsiegelung und Begrünung","Direct tenant route",FALSE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Förderung für Dachbegrünung und Fassadenbegrünung","Direct tenant route",FALSE,0.888888888888889,3,0.529411764705882
+"Canada","Montréal","RénoPlex","Direct tenant route",FALSE,0.777777777777778,2,0.125
+"Canada","Montréal","Programme baril récupérateur d’eau de pluie / Programmes verts Saint-Laurent","Direct tenant route",TRUE,0.777777777777778,2,0.125
+"France","Lyon","Jardins de rue","Direct tenant route",FALSE,0.888888888888889,3,0.529411764705882
+"Germany","Hamburg","RISA-Förderprogramm ""Mach dein Grundstück regenfit!""","Direct tenant route",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Förderprogramm Dachbegrünung / Gebäudebegrünung","Direct tenant route",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Hamburger Gründachförderung / Förderung Grüner Fassaden","Direct tenant route",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Stuttgart","Stuttgarter Grünprogramm","Direct tenant route",FALSE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Schwammstadt / ELKA-Förderung in Witten","Direct tenant route",FALSE,0.777777777777778,2,0.461538461538462
+"Other (pooled)","Budapest","Égig Érő Fű","Direct tenant route",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Kispest esővízgyűjtő program","Direct tenant route",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Csapadékvízgyűjtő edény igénylésének eljárása","Direct tenant route",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Ingyenes esővízgyűjtő edények kerületieknek / Free rainwater containers for district residents","Direct tenant route",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Esővízgyűjtő tartályok biztosítása a lakosság részére","Direct tenant route",TRUE,0.888888888888889,5,0.6
+"Japan","Yokohama","横浜市雨水貯留タンク設置助成制度 / Yokohama rainwater storage tank subsidy","Direct tenant route",FALSE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","Publicly Accessible Private Green Space Creation Support Program","Direct tenant route",FALSE,0.888888888888889,2,0.272727272727273
+"United States","Philadelphia","Philadelphia Rain Check","Direct tenant route",FALSE,0.777777777777778,2,0.363636363636364
+"United States","Lynchburg","Stormwater Utility Credit Program","Direct tenant route",FALSE,0.777777777777778,2,0.222222222222222
+"United States","New York City","Green Infrastructure Grant Program","Direct tenant route",FALSE,0.777777777777778,2,0.695652173913043
+"United States","New York City","Green Roof Tax Abatement","Direct tenant route",FALSE,0.777777777777778,2,0.695652173913043
+"United States","Philadelphia","Stormwater Grants","Direct tenant route",FALSE,0.777777777777778,2,0.363636363636364
+"United States","New York City","Green Infrastructure Grant Program","Direct tenant route",FALSE,0.777777777777778,2,0.695652173913043
+"United States","San Antonio","SAWS Rainwater Harvesting Program","Direct tenant route",FALSE,0.555555555555556,2,0.375
+"United States","San Antonio","SAWS WaterSaver Landscape Coupon","Direct tenant route",FALSE,0.555555555555556,2,0.375
+"United States","New York City","Green Infrastructure Grant Program","Direct tenant route",FALSE,0.777777777777778,2,0.695652173913043
+"United States","West Hollywood","Grass Replacement Rebate pathway","Direct tenant route",FALSE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","West Hollywood Rain Barrel Program","Direct tenant route",FALSE,0.555555555555556,2,0.285714285714286
+"Germany","Stuttgart","Förderprogramm Urbane Gärten","Direct tenant route",FALSE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Niederschlagswassergebühr: Gebührenminderung durch Entsiegelung, Abkopplung, Rückhaltung und Versickerung [Witten]","Direct tenant route",FALSE,0.777777777777778,2,0.461538461538462
+"United States","Lynchburg","Rain Barrel Workshop Program","Direct tenant route",FALSE,0.777777777777778,2,0.222222222222222
+"France","Lyon","Jardins partagés et initiatives d’agriculture urbaine","Direct tenant route",FALSE,0.888888888888889,3,0.529411764705882
+"France","Lyon","Appel à projets Renaturons Lyon - chantiers participatifs et cogestion","Direct tenant route",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","WieNeu+ Hernals / Grätzlmarie - Klimafitte Innenhöfe","Financial instrument",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Wien Begrünungsförderung / Entsiegelung und Begrünung","Financial instrument",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Förderung für Dachbegrünung und Fassadenbegrünung","Financial instrument",TRUE,0.888888888888889,3,0.529411764705882
+"Canada","Montréal","RénoPlex","Financial instrument",TRUE,0.777777777777778,2,0.125
+"Canada","Montréal","Programme baril récupérateur d’eau de pluie / Programmes verts Saint-Laurent","Financial instrument",FALSE,0.777777777777778,2,0.125
+"France","Lyon","Jardins de rue","Financial instrument",FALSE,0.888888888888889,3,0.529411764705882
+"Germany","Hamburg","RISA-Förderprogramm ""Mach dein Grundstück regenfit!""","Financial instrument",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Förderprogramm Dachbegrünung / Gebäudebegrünung","Financial instrument",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Hamburger Gründachförderung / Förderung Grüner Fassaden","Financial instrument",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Stuttgart","Stuttgarter Grünprogramm","Financial instrument",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Schwammstadt / ELKA-Förderung in Witten","Financial instrument",TRUE,0.777777777777778,2,0.461538461538462
+"Other (pooled)","Budapest","Égig Érő Fű","Financial instrument",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Kispest esővízgyűjtő program","Financial instrument",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Csapadékvízgyűjtő edény igénylésének eljárása","Financial instrument",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Ingyenes esővízgyűjtő edények kerületieknek / Free rainwater containers for district residents","Financial instrument",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Esővízgyűjtő tartályok biztosítása a lakosság részére","Financial instrument",FALSE,0.888888888888889,5,0.6
+"Japan","Yokohama","横浜市雨水貯留タンク設置助成制度 / Yokohama rainwater storage tank subsidy","Financial instrument",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","Publicly Accessible Private Green Space Creation Support Program","Financial instrument",TRUE,0.888888888888889,2,0.272727272727273
+"United States","Philadelphia","Philadelphia Rain Check","Financial instrument",FALSE,0.777777777777778,2,0.363636363636364
+"United States","Lynchburg","Stormwater Utility Credit Program","Financial instrument",TRUE,0.777777777777778,2,0.222222222222222
+"United States","New York City","Green Infrastructure Grant Program","Financial instrument",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","Green Roof Tax Abatement","Financial instrument",TRUE,0.777777777777778,2,0.695652173913043
+"United States","Philadelphia","Stormwater Grants","Financial instrument",TRUE,0.777777777777778,2,0.363636363636364
+"United States","New York City","Green Infrastructure Grant Program","Financial instrument",TRUE,0.777777777777778,2,0.695652173913043
+"United States","San Antonio","SAWS Rainwater Harvesting Program","Financial instrument",TRUE,0.555555555555556,2,0.375
+"United States","San Antonio","SAWS WaterSaver Landscape Coupon","Financial instrument",FALSE,0.555555555555556,2,0.375
+"United States","New York City","Green Infrastructure Grant Program","Financial instrument",TRUE,0.777777777777778,2,0.695652173913043
+"United States","West Hollywood","Grass Replacement Rebate pathway","Financial instrument",TRUE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","West Hollywood Rain Barrel Program","Financial instrument",FALSE,0.555555555555556,2,0.285714285714286
+"Germany","Stuttgart","Förderprogramm Urbane Gärten","Financial instrument",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Niederschlagswassergebühr: Gebührenminderung durch Entsiegelung, Abkopplung, Rückhaltung und Versickerung [Witten]","Financial instrument",TRUE,0.777777777777778,2,0.461538461538462
+"United States","Lynchburg","Rain Barrel Workshop Program","Financial instrument",FALSE,0.777777777777778,2,0.222222222222222
+"France","Lyon","Jardins partagés et initiatives d’agriculture urbaine","Financial instrument",TRUE,0.888888888888889,3,0.529411764705882
+"France","Lyon","Appel à projets Renaturons Lyon - chantiers participatifs et cogestion","Financial instrument",FALSE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","WieNeu+ Hernals / Grätzlmarie - Klimafitte Innenhöfe","Standards or advice",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Wien Begrünungsförderung / Entsiegelung und Begrünung","Standards or advice",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Förderung für Dachbegrünung und Fassadenbegrünung","Standards or advice",TRUE,0.888888888888889,3,0.529411764705882
+"Canada","Montréal","RénoPlex","Standards or advice",TRUE,0.777777777777778,2,0.125
+"Canada","Montréal","Programme baril récupérateur d’eau de pluie / Programmes verts Saint-Laurent","Standards or advice",TRUE,0.777777777777778,2,0.125
+"France","Lyon","Jardins de rue","Standards or advice",TRUE,0.888888888888889,3,0.529411764705882
+"Germany","Hamburg","RISA-Förderprogramm ""Mach dein Grundstück regenfit!""","Standards or advice",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Förderprogramm Dachbegrünung / Gebäudebegrünung","Standards or advice",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Hamburger Gründachförderung / Förderung Grüner Fassaden","Standards or advice",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Stuttgart","Stuttgarter Grünprogramm","Standards or advice",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Schwammstadt / ELKA-Förderung in Witten","Standards or advice",TRUE,0.777777777777778,2,0.461538461538462
+"Other (pooled)","Budapest","Égig Érő Fű","Standards or advice",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Kispest esővízgyűjtő program","Standards or advice",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Csapadékvízgyűjtő edény igénylésének eljárása","Standards or advice",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Ingyenes esővízgyűjtő edények kerületieknek / Free rainwater containers for district residents","Standards or advice",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Esővízgyűjtő tartályok biztosítása a lakosság részére","Standards or advice",TRUE,0.888888888888889,5,0.6
+"Japan","Yokohama","横浜市雨水貯留タンク設置助成制度 / Yokohama rainwater storage tank subsidy","Standards or advice",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","Publicly Accessible Private Green Space Creation Support Program","Standards or advice",TRUE,0.888888888888889,2,0.272727272727273
+"United States","Philadelphia","Philadelphia Rain Check","Standards or advice",TRUE,0.777777777777778,2,0.363636363636364
+"United States","Lynchburg","Stormwater Utility Credit Program","Standards or advice",TRUE,0.777777777777778,2,0.222222222222222
+"United States","New York City","Green Infrastructure Grant Program","Standards or advice",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","Green Roof Tax Abatement","Standards or advice",TRUE,0.777777777777778,2,0.695652173913043
+"United States","Philadelphia","Stormwater Grants","Standards or advice",TRUE,0.777777777777778,2,0.363636363636364
+"United States","New York City","Green Infrastructure Grant Program","Standards or advice",TRUE,0.777777777777778,2,0.695652173913043
+"United States","San Antonio","SAWS Rainwater Harvesting Program","Standards or advice",TRUE,0.555555555555556,2,0.375
+"United States","San Antonio","SAWS WaterSaver Landscape Coupon","Standards or advice",TRUE,0.555555555555556,2,0.375
+"United States","New York City","Green Infrastructure Grant Program","Standards or advice",TRUE,0.777777777777778,2,0.695652173913043
+"United States","West Hollywood","Grass Replacement Rebate pathway","Standards or advice",TRUE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","West Hollywood Rain Barrel Program","Standards or advice",TRUE,0.555555555555556,2,0.285714285714286
+"Germany","Stuttgart","Förderprogramm Urbane Gärten","Standards or advice",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Niederschlagswassergebühr: Gebührenminderung durch Entsiegelung, Abkopplung, Rückhaltung und Versickerung [Witten]","Standards or advice",TRUE,0.777777777777778,2,0.461538461538462
+"United States","Lynchburg","Rain Barrel Workshop Program","Standards or advice",FALSE,0.777777777777778,2,0.222222222222222
+"France","Lyon","Jardins partagés et initiatives d’agriculture urbaine","Standards or advice",TRUE,0.888888888888889,3,0.529411764705882
+"France","Lyon","Appel à projets Renaturons Lyon - chantiers participatifs et cogestion","Standards or advice",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","WieNeu+ Hernals / Grätzlmarie - Klimafitte Innenhöfe","Maintenance support",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Wien Begrünungsförderung / Entsiegelung und Begrünung","Maintenance support",FALSE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Förderung für Dachbegrünung und Fassadenbegrünung","Maintenance support",FALSE,0.888888888888889,3,0.529411764705882
+"Canada","Montréal","RénoPlex","Maintenance support",FALSE,0.777777777777778,2,0.125
+"Canada","Montréal","Programme baril récupérateur d’eau de pluie / Programmes verts Saint-Laurent","Maintenance support",FALSE,0.777777777777778,2,0.125
+"France","Lyon","Jardins de rue","Maintenance support",TRUE,0.888888888888889,3,0.529411764705882
+"Germany","Hamburg","RISA-Förderprogramm ""Mach dein Grundstück regenfit!""","Maintenance support",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Förderprogramm Dachbegrünung / Gebäudebegrünung","Maintenance support",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Hamburger Gründachförderung / Förderung Grüner Fassaden","Maintenance support",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Stuttgart","Stuttgarter Grünprogramm","Maintenance support",FALSE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Schwammstadt / ELKA-Förderung in Witten","Maintenance support",TRUE,0.777777777777778,2,0.461538461538462
+"Other (pooled)","Budapest","Égig Érő Fű","Maintenance support",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Kispest esővízgyűjtő program","Maintenance support",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Csapadékvízgyűjtő edény igénylésének eljárása","Maintenance support",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Ingyenes esővízgyűjtő edények kerületieknek / Free rainwater containers for district residents","Maintenance support",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Esővízgyűjtő tartályok biztosítása a lakosság részére","Maintenance support",TRUE,0.888888888888889,5,0.6
+"Japan","Yokohama","横浜市雨水貯留タンク設置助成制度 / Yokohama rainwater storage tank subsidy","Maintenance support",FALSE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","Publicly Accessible Private Green Space Creation Support Program","Maintenance support",TRUE,0.888888888888889,2,0.272727272727273
+"United States","Philadelphia","Philadelphia Rain Check","Maintenance support",TRUE,0.777777777777778,2,0.363636363636364
+"United States","Lynchburg","Stormwater Utility Credit Program","Maintenance support",FALSE,0.777777777777778,2,0.222222222222222
+"United States","New York City","Green Infrastructure Grant Program","Maintenance support",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","Green Roof Tax Abatement","Maintenance support",TRUE,0.777777777777778,2,0.695652173913043
+"United States","Philadelphia","Stormwater Grants","Maintenance support",TRUE,0.777777777777778,2,0.363636363636364
+"United States","New York City","Green Infrastructure Grant Program","Maintenance support",TRUE,0.777777777777778,2,0.695652173913043
+"United States","San Antonio","SAWS Rainwater Harvesting Program","Maintenance support",TRUE,0.555555555555556,2,0.375
+"United States","San Antonio","SAWS WaterSaver Landscape Coupon","Maintenance support",TRUE,0.555555555555556,2,0.375
+"United States","New York City","Green Infrastructure Grant Program","Maintenance support",TRUE,0.777777777777778,2,0.695652173913043
+"United States","West Hollywood","Grass Replacement Rebate pathway","Maintenance support",TRUE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","West Hollywood Rain Barrel Program","Maintenance support",FALSE,0.555555555555556,2,0.285714285714286
+"Germany","Stuttgart","Förderprogramm Urbane Gärten","Maintenance support",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Niederschlagswassergebühr: Gebührenminderung durch Entsiegelung, Abkopplung, Rückhaltung und Versickerung [Witten]","Maintenance support",TRUE,0.777777777777778,2,0.461538461538462
+"United States","Lynchburg","Rain Barrel Workshop Program","Maintenance support",TRUE,0.777777777777778,2,0.222222222222222
+"France","Lyon","Jardins partagés et initiatives d’agriculture urbaine","Maintenance support",TRUE,0.888888888888889,3,0.529411764705882
+"France","Lyon","Appel à projets Renaturons Lyon - chantiers participatifs et cogestion","Maintenance support",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","WieNeu+ Hernals / Grätzlmarie - Klimafitte Innenhöfe","Monitoring or review",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Wien Begrünungsförderung / Entsiegelung und Begrünung","Monitoring or review",FALSE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","Förderung für Dachbegrünung und Fassadenbegrünung","Monitoring or review",TRUE,0.888888888888889,3,0.529411764705882
+"Canada","Montréal","RénoPlex","Monitoring or review",FALSE,0.777777777777778,2,0.125
+"Canada","Montréal","Programme baril récupérateur d’eau de pluie / Programmes verts Saint-Laurent","Monitoring or review",FALSE,0.777777777777778,2,0.125
+"France","Lyon","Jardins de rue","Monitoring or review",TRUE,0.888888888888889,3,0.529411764705882
+"Germany","Hamburg","RISA-Förderprogramm ""Mach dein Grundstück regenfit!""","Monitoring or review",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Förderprogramm Dachbegrünung / Gebäudebegrünung","Monitoring or review",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","Hamburger Gründachförderung / Förderung Grüner Fassaden","Monitoring or review",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Stuttgart","Stuttgarter Grünprogramm","Monitoring or review",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Schwammstadt / ELKA-Förderung in Witten","Monitoring or review",FALSE,0.777777777777778,2,0.461538461538462
+"Other (pooled)","Budapest","Égig Érő Fű","Monitoring or review",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Kispest esővízgyűjtő program","Monitoring or review",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Csapadékvízgyűjtő edény igénylésének eljárása","Monitoring or review",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Ingyenes esővízgyűjtő edények kerületieknek / Free rainwater containers for district residents","Monitoring or review",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","Esővízgyűjtő tartályok biztosítása a lakosság részére","Monitoring or review",TRUE,0.888888888888889,5,0.6
+"Japan","Yokohama","横浜市雨水貯留タンク設置助成制度 / Yokohama rainwater storage tank subsidy","Monitoring or review",FALSE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","Publicly Accessible Private Green Space Creation Support Program","Monitoring or review",TRUE,0.888888888888889,2,0.272727272727273
+"United States","Philadelphia","Philadelphia Rain Check","Monitoring or review",FALSE,0.777777777777778,2,0.363636363636364
+"United States","Lynchburg","Stormwater Utility Credit Program","Monitoring or review",TRUE,0.777777777777778,2,0.222222222222222
+"United States","New York City","Green Infrastructure Grant Program","Monitoring or review",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","Green Roof Tax Abatement","Monitoring or review",FALSE,0.777777777777778,2,0.695652173913043
+"United States","Philadelphia","Stormwater Grants","Monitoring or review",FALSE,0.777777777777778,2,0.363636363636364
+"United States","New York City","Green Infrastructure Grant Program","Monitoring or review",FALSE,0.777777777777778,2,0.695652173913043
+"United States","San Antonio","SAWS Rainwater Harvesting Program","Monitoring or review",FALSE,0.555555555555556,2,0.375
+"United States","San Antonio","SAWS WaterSaver Landscape Coupon","Monitoring or review",FALSE,0.555555555555556,2,0.375
+"United States","New York City","Green Infrastructure Grant Program","Monitoring or review",TRUE,0.777777777777778,2,0.695652173913043
+"United States","West Hollywood","Grass Replacement Rebate pathway","Monitoring or review",FALSE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","West Hollywood Rain Barrel Program","Monitoring or review",FALSE,0.555555555555556,2,0.285714285714286
+"Germany","Stuttgart","Förderprogramm Urbane Gärten","Monitoring or review",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","Niederschlagswassergebühr: Gebührenminderung durch Entsiegelung, Abkopplung, Rückhaltung und Versickerung [Witten]","Monitoring or review",FALSE,0.777777777777778,2,0.461538461538462
+"United States","Lynchburg","Rain Barrel Workshop Program","Monitoring or review",TRUE,0.777777777777778,2,0.222222222222222
+"France","Lyon","Jardins partagés et initiatives d’agriculture urbaine","Monitoring or review",TRUE,0.888888888888889,3,0.529411764705882
+"France","Lyon","Appel à projets Renaturons Lyon - chantiers participatifs et cogestion","Monitoring or review",TRUE,0.888888888888889,3,0.529411764705882
+"Canada","Montréal","COMBINED PORTFOLIO","Controller route",TRUE,0.777777777777778,2,0.125
+"Canada","Montréal","COMBINED PORTFOLIO","Direct tenant route",TRUE,0.777777777777778,2,0.125
+"Canada","Montréal","COMBINED PORTFOLIO","Financial instrument",TRUE,0.777777777777778,2,0.125
+"Canada","Montréal","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.777777777777778,2,0.125
+"Canada","Montréal","COMBINED PORTFOLIO","Maintenance support",FALSE,0.777777777777778,2,0.125
+"Canada","Montréal","COMBINED PORTFOLIO","Monitoring or review",FALSE,0.777777777777778,2,0.125
+"Canada","Montréal","COMBINED PORTFOLIO","Roof or facade measures",TRUE,0.777777777777778,2,0.125
+"Canada","Montréal","COMBINED PORTFOLIO","Standards or advice",TRUE,0.777777777777778,2,0.125
+"Canada","Montréal","COMBINED PORTFOLIO","Storage or trees",TRUE,0.777777777777778,2,0.125
+"France","Lyon","COMBINED PORTFOLIO","Controller route",FALSE,0.888888888888889,3,0.529411764705882
+"France","Lyon","COMBINED PORTFOLIO","Direct tenant route",TRUE,0.888888888888889,3,0.529411764705882
+"France","Lyon","COMBINED PORTFOLIO","Financial instrument",TRUE,0.888888888888889,3,0.529411764705882
+"France","Lyon","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.888888888888889,3,0.529411764705882
+"France","Lyon","COMBINED PORTFOLIO","Maintenance support",TRUE,0.888888888888889,3,0.529411764705882
+"France","Lyon","COMBINED PORTFOLIO","Monitoring or review",TRUE,0.888888888888889,3,0.529411764705882
+"France","Lyon","COMBINED PORTFOLIO","Roof or facade measures",TRUE,0.888888888888889,3,0.529411764705882
+"France","Lyon","COMBINED PORTFOLIO","Standards or advice",TRUE,0.888888888888889,3,0.529411764705882
+"France","Lyon","COMBINED PORTFOLIO","Storage or trees",TRUE,0.888888888888889,3,0.529411764705882
+"Germany","Hamburg","COMBINED PORTFOLIO","Controller route",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","COMBINED PORTFOLIO","Direct tenant route",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","COMBINED PORTFOLIO","Financial instrument",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","COMBINED PORTFOLIO","Maintenance support",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","COMBINED PORTFOLIO","Monitoring or review",FALSE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","COMBINED PORTFOLIO","Roof or facade measures",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","COMBINED PORTFOLIO","Standards or advice",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Hamburg","COMBINED PORTFOLIO","Storage or trees",TRUE,0.777777777777778,3,0.533333333333333
+"Germany","Stuttgart","COMBINED PORTFOLIO","Controller route",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Stuttgart","COMBINED PORTFOLIO","Direct tenant route",FALSE,0.777777777777778,2,0.416666666666667
+"Germany","Stuttgart","COMBINED PORTFOLIO","Financial instrument",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Stuttgart","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Stuttgart","COMBINED PORTFOLIO","Maintenance support",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Stuttgart","COMBINED PORTFOLIO","Monitoring or review",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Stuttgart","COMBINED PORTFOLIO","Roof or facade measures",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Stuttgart","COMBINED PORTFOLIO","Standards or advice",TRUE,0.777777777777778,2,0.416666666666667
+"Germany","Stuttgart","COMBINED PORTFOLIO","Storage or trees",FALSE,0.777777777777778,2,0.416666666666667
+"Germany","Witten","COMBINED PORTFOLIO","Controller route",TRUE,0.777777777777778,2,0.461538461538462
+"Germany","Witten","COMBINED PORTFOLIO","Direct tenant route",FALSE,0.777777777777778,2,0.461538461538462
+"Germany","Witten","COMBINED PORTFOLIO","Financial instrument",TRUE,0.777777777777778,2,0.461538461538462
+"Germany","Witten","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.777777777777778,2,0.461538461538462
+"Germany","Witten","COMBINED PORTFOLIO","Maintenance support",TRUE,0.777777777777778,2,0.461538461538462
+"Germany","Witten","COMBINED PORTFOLIO","Monitoring or review",FALSE,0.777777777777778,2,0.461538461538462
+"Germany","Witten","COMBINED PORTFOLIO","Roof or facade measures",TRUE,0.777777777777778,2,0.461538461538462
+"Germany","Witten","COMBINED PORTFOLIO","Standards or advice",TRUE,0.777777777777778,2,0.461538461538462
+"Germany","Witten","COMBINED PORTFOLIO","Storage or trees",TRUE,0.777777777777778,2,0.461538461538462
+"Japan","Yokohama","COMBINED PORTFOLIO","Controller route",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","COMBINED PORTFOLIO","Direct tenant route",FALSE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","COMBINED PORTFOLIO","Financial instrument",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","COMBINED PORTFOLIO","Maintenance support",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","COMBINED PORTFOLIO","Monitoring or review",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","COMBINED PORTFOLIO","Roof or facade measures",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","COMBINED PORTFOLIO","Standards or advice",TRUE,0.888888888888889,2,0.272727272727273
+"Japan","Yokohama","COMBINED PORTFOLIO","Storage or trees",TRUE,0.888888888888889,2,0.272727272727273
+"Other (pooled)","Budapest","COMBINED PORTFOLIO","Controller route",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","COMBINED PORTFOLIO","Direct tenant route",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","COMBINED PORTFOLIO","Financial instrument",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","COMBINED PORTFOLIO","Ground or subsurface measures",FALSE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","COMBINED PORTFOLIO","Maintenance support",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","COMBINED PORTFOLIO","Monitoring or review",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","COMBINED PORTFOLIO","Roof or facade measures",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","COMBINED PORTFOLIO","Standards or advice",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Budapest","COMBINED PORTFOLIO","Storage or trees",TRUE,0.888888888888889,5,0.6
+"Other (pooled)","Vienna","COMBINED PORTFOLIO","Controller route",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","COMBINED PORTFOLIO","Direct tenant route",FALSE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","COMBINED PORTFOLIO","Financial instrument",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","COMBINED PORTFOLIO","Maintenance support",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","COMBINED PORTFOLIO","Monitoring or review",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","COMBINED PORTFOLIO","Roof or facade measures",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","COMBINED PORTFOLIO","Standards or advice",TRUE,0.888888888888889,3,0.529411764705882
+"Other (pooled)","Vienna","COMBINED PORTFOLIO","Storage or trees",TRUE,0.888888888888889,3,0.529411764705882
+"United States","Lynchburg","COMBINED PORTFOLIO","Controller route",TRUE,0.777777777777778,2,0.222222222222222
+"United States","Lynchburg","COMBINED PORTFOLIO","Direct tenant route",FALSE,0.777777777777778,2,0.222222222222222
+"United States","Lynchburg","COMBINED PORTFOLIO","Financial instrument",TRUE,0.777777777777778,2,0.222222222222222
+"United States","Lynchburg","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.777777777777778,2,0.222222222222222
+"United States","Lynchburg","COMBINED PORTFOLIO","Maintenance support",TRUE,0.777777777777778,2,0.222222222222222
+"United States","Lynchburg","COMBINED PORTFOLIO","Monitoring or review",TRUE,0.777777777777778,2,0.222222222222222
+"United States","Lynchburg","COMBINED PORTFOLIO","Roof or facade measures",FALSE,0.777777777777778,2,0.222222222222222
+"United States","Lynchburg","COMBINED PORTFOLIO","Standards or advice",TRUE,0.777777777777778,2,0.222222222222222
+"United States","Lynchburg","COMBINED PORTFOLIO","Storage or trees",TRUE,0.777777777777778,2,0.222222222222222
+"United States","New York City","COMBINED PORTFOLIO","Controller route",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","COMBINED PORTFOLIO","Direct tenant route",FALSE,0.777777777777778,2,0.695652173913043
+"United States","New York City","COMBINED PORTFOLIO","Financial instrument",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","COMBINED PORTFOLIO","Maintenance support",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","COMBINED PORTFOLIO","Monitoring or review",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","COMBINED PORTFOLIO","Roof or facade measures",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","COMBINED PORTFOLIO","Standards or advice",TRUE,0.777777777777778,2,0.695652173913043
+"United States","New York City","COMBINED PORTFOLIO","Storage or trees",FALSE,0.777777777777778,2,0.695652173913043
+"United States","Philadelphia","COMBINED PORTFOLIO","Controller route",TRUE,0.777777777777778,2,0.363636363636364
+"United States","Philadelphia","COMBINED PORTFOLIO","Direct tenant route",FALSE,0.777777777777778,2,0.363636363636364
+"United States","Philadelphia","COMBINED PORTFOLIO","Financial instrument",TRUE,0.777777777777778,2,0.363636363636364
+"United States","Philadelphia","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.777777777777778,2,0.363636363636364
+"United States","Philadelphia","COMBINED PORTFOLIO","Maintenance support",TRUE,0.777777777777778,2,0.363636363636364
+"United States","Philadelphia","COMBINED PORTFOLIO","Monitoring or review",FALSE,0.777777777777778,2,0.363636363636364
+"United States","Philadelphia","COMBINED PORTFOLIO","Roof or facade measures",TRUE,0.777777777777778,2,0.363636363636364
+"United States","Philadelphia","COMBINED PORTFOLIO","Standards or advice",TRUE,0.777777777777778,2,0.363636363636364
+"United States","Philadelphia","COMBINED PORTFOLIO","Storage or trees",TRUE,0.777777777777778,2,0.363636363636364
+"United States","San Antonio","COMBINED PORTFOLIO","Controller route",FALSE,0.555555555555556,2,0.375
+"United States","San Antonio","COMBINED PORTFOLIO","Direct tenant route",FALSE,0.555555555555556,2,0.375
+"United States","San Antonio","COMBINED PORTFOLIO","Financial instrument",TRUE,0.555555555555556,2,0.375
+"United States","San Antonio","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.555555555555556,2,0.375
+"United States","San Antonio","COMBINED PORTFOLIO","Maintenance support",TRUE,0.555555555555556,2,0.375
+"United States","San Antonio","COMBINED PORTFOLIO","Monitoring or review",FALSE,0.555555555555556,2,0.375
+"United States","San Antonio","COMBINED PORTFOLIO","Roof or facade measures",FALSE,0.555555555555556,2,0.375
+"United States","San Antonio","COMBINED PORTFOLIO","Standards or advice",TRUE,0.555555555555556,2,0.375
+"United States","San Antonio","COMBINED PORTFOLIO","Storage or trees",TRUE,0.555555555555556,2,0.375
+"United States","West Hollywood","COMBINED PORTFOLIO","Controller route",FALSE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","COMBINED PORTFOLIO","Direct tenant route",FALSE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","COMBINED PORTFOLIO","Financial instrument",TRUE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","COMBINED PORTFOLIO","Ground or subsurface measures",TRUE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","COMBINED PORTFOLIO","Maintenance support",TRUE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","COMBINED PORTFOLIO","Monitoring or review",FALSE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","COMBINED PORTFOLIO","Roof or facade measures",FALSE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","COMBINED PORTFOLIO","Standards or advice",TRUE,0.555555555555556,2,0.285714285714286
+"United States","West Hollywood","COMBINED PORTFOLIO","Storage or trees",TRUE,0.555555555555556,2,0.285714285714286

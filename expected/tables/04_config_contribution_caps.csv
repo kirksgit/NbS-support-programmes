@@ -1,0 +1,23 @@
+"cap_currency","cap_band","n"
+"AUD",NA,3
+"CAD","lower third",11
+"CAD","middle third",13
+"CAD","upper third",8
+"CHF",NA,2
+"DKK",NA,1
+"EUR","lower third",51
+"EUR","middle third",63
+"EUR","upper third",39
+"HUF",NA,1
+"JPY","lower third",54
+"JPY","middle third",26
+"JPY","upper third",35
+"Other dollar",NA,1
+"PLN","lower third",5
+"PLN","middle third",5
+"PLN","upper third",5
+"SGD",NA,1
+"USD","lower third",79
+"USD","middle third",81
+"USD","upper third",59
+NA,NA,41

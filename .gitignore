@@ -1,0 +1,11 @@
+output/
+run.log
+Rplots.pdf
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.Rhistory
+.RData
+.venv-fig/
+expected/figures/

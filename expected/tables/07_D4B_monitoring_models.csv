@@ -1,0 +1,19 @@
+"term","estimate","std.error","statistic","coef.type","model","p.value","separation_flag","non_estimable","covariance","n_clusters"
+"lead_bodyNGO/partnership",0.222795491505473,0.238464674071336,0.934291388748109,"coefficient","D4B monitoring (ordinal)",0.350153605086903,FALSE,FALSE,"model-based (not cluster-robust)",28
+"lead_bodyOther",-1.5274947517725,1.23971054518353,-1.23213822590043,"coefficient","D4B monitoring (ordinal)",0.217897454228537,FALSE,FALSE,"model-based (not cluster-robust)",28
+"lead_bodyUtility",0.127170625972508,0.210494591807981,0.604151512303539,"coefficient","D4B monitoring (ordinal)",0.545742914382527,FALSE,FALSE,"model-based (not cluster-robust)",28
+"delivery_arch3Coordinated/multi-department",-0.20539945309191,0.194862965719514,-1.05407126661288,"coefficient","D4B monitoring (ordinal)",0.291850290105198,FALSE,FALSE,"model-based (not cluster-robust)",28
+"delivery_arch3Partnered delivery",0.0744081428966174,0.197765595625637,0.376244122043701,"coefficient","D4B monitoring (ordinal)",0.706735416460432,FALSE,FALSE,"model-based (not cluster-robust)",28
+"funding_horizonFixed-term/pilot",0.222031438886088,0.199009386905722,1.11568324659617,"coefficient","D4B monitoring (ordinal)",0.264557744312029,FALSE,FALSE,"model-based (not cluster-robust)",28
+"funding_horizonRecurring annual",-0.00775859627919208,0.176696706955822,-0.0439091164337992,"coefficient","D4B monitoring (ordinal)",0.964976848447787,FALSE,FALSE,"model-based (not cluster-robust)",28
+"pop_c",0.117058604357664,0.0758370821842844,1.5435536413863,"coefficient","D4B monitoring (ordinal)",0.122696503038099,FALSE,FALSE,"model-based (not cluster-robust)",28
+"prog_age_c",0.0385845513881582,0.0145419858753001,2.65332064815818,"coefficient","D4B monitoring (ordinal)",0.00797041155647182,FALSE,FALSE,"model-based (not cluster-robust)",28
+"region_modCentral/Eastern Europe",0.95021525311664,0.377745823898397,2.51548843958159,"coefficient","D4B monitoring (ordinal)",0.0118867575514745,FALSE,FALSE,"model-based (not cluster-robust)",28
+"region_modEast Asia",-1.24866893875282,0.273441722031524,-4.56649018107365,"coefficient","D4B monitoring (ordinal)",4.95958257840101e-06,FALSE,FALSE,"model-based (not cluster-robust)",28
+"region_modOther regions",0.929129930126627,0.401588600740914,2.31363621480396,"coefficient","D4B monitoring (ordinal)",0.0206876854307823,FALSE,FALSE,"model-based (not cluster-robust)",28
+"region_modWestern Europe",0.691308559739788,0.200227348289929,3.45261806463507,"coefficient","D4B monitoring (ordinal)",0.000555174463414021,FALSE,FALSE,"model-based (not cluster-robust)",28
+"Feedback channel only|Webpage reporting + feedback",0.538018192560672,0.204041840212039,2.63680327525749,"scale","D4B monitoring (ordinal)",0.00836913514979698,FALSE,FALSE,"model-based (not cluster-robust)",28
+"Webpage reporting + feedback|Review only",0.550710496936073,0.204140266872616,2.6977063632415,"scale","D4B monitoring (ordinal)",0.00698189956806505,FALSE,FALSE,"model-based (not cluster-robust)",28
+"Review only|Published indicators/report",0.576075995152507,0.204340244354912,2.81919989364376,"scale","D4B monitoring (ordinal)",0.00481435265368546,FALSE,FALSE,"model-based (not cluster-robust)",28
+"Published indicators/report|Indicators + review",1.63743682564541,0.213229455936748,7.67922432879602,"scale","D4B monitoring (ordinal)",1.59872115546023e-14,FALSE,FALSE,"model-based (not cluster-robust)",28
+"Indicators + review|Indeterminate",1.79264413617077,0.214666208680442,8.35084453762053,"scale","D4B monitoring (ordinal)",0,FALSE,FALSE,"model-based (not cluster-robust)",28

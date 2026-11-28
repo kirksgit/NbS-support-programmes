@@ -1,0 +1,7 @@
+"model","term","estimate","std.error","statistic","p.value","or","or_lo","or_hi","covariance","n_clusters","non_estimable","separation_flag","n"
+"D2 route_open | SEs clustered on programme family","renter_c",-0.0102850658256471,0.147843394214249,-0.0695673004553884,0.944538064316945,0.989767644599031,0.740775166699773,1.32245252585816,"cluster-robust (HC0)",650,FALSE,FALSE,693
+"D2 route_open | SEs clustered on programme family","bldg_integrated",0.727723873162064,0.309557498101462,2.35085203112587,0.0187304806518147,2.07036283217663,1.12861495442185,3.79793147349729,"cluster-robust (HC0)",650,FALSE,FALSE,693
+"D2 route_open | SEs clustered on programme family","renter_c:bldg_integrated",0.0226279079915967,0.252543543336245,0.089600025772463,0.928605063926988,1.02288586107349,0.623530600207131,1.67801786221314,"cluster-robust (HC0)",650,FALSE,FALSE,693
+"D2 route_open | one record per programme family","renter_c",-0.0404146859928822,0.114328164966331,-0.35349719821694,0.723715728862524,0.960391095829204,0.767591269000113,1.20161744172716,"cluster-robust (HC0)",28,FALSE,FALSE,650
+"D2 route_open | one record per programme family","bldg_integrated",0.693513182758724,0.404713954700176,1.7135885103653,0.0866043251743767,2.00073213837151,0.905085224992494,4.42270957361594,"cluster-robust (HC0)",28,FALSE,FALSE,650
+"D2 route_open | one record per programme family","renter_c:bldg_integrated",0.021470939058578,0.200488245674667,0.107093256197268,0.914714997174875,1.02170309825206,0.689708646189345,1.51350461784885,"cluster-robust (HC0)",28,FALSE,FALSE,650

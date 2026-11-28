@@ -1,0 +1,41 @@
+"region_mod","requirement","n_applicable","documented","partial","misfit","indeterminate","pct_documented"
+"North America","Hazard-responsive intervention portfolio",347,336,4,5,2,96.8299711815562
+"Central/Eastern Europe","Hazard-responsive intervention portfolio",26,23,3,0,0,88.4615384615385
+"East Asia","Hazard-responsive intervention portfolio",125,122,3,0,0,97.6
+"Other regions","Hazard-responsive intervention portfolio",25,25,0,0,0,100
+"Western Europe","Hazard-responsive intervention portfolio",184,173,7,2,2,94.0217391304348
+"North America","Relevant property-controller pathway",347,217,49,74,7,62.536023054755
+"Central/Eastern Europe","Relevant property-controller pathway",26,25,0,1,0,96.1538461538462
+"East Asia","Relevant property-controller pathway",125,82,25,14,4,65.6
+"Other regions","Relevant property-controller pathway",25,18,4,2,1,72
+"Western Europe","Relevant property-controller pathway",184,81,75,26,2,44.0217391304348
+"North America","Tenant or collective route",340,229,0,0,7,67.3529411764706
+"Central/Eastern Europe","Tenant or collective route",26,21,0,0,0,80.7692307692308
+"East Asia","Tenant or collective route",121,81,0,0,4,66.9421487603306
+"Other regions","Tenant or collective route",24,19,0,0,1,79.1666666666667
+"Western Europe","Tenant or collective route",182,156,0,0,2,85.7142857142857
+"North America","Appropriate technical enablement",345,228,99,18,2,66.0869565217391
+"Central/Eastern Europe","Appropriate technical enablement",26,6,10,9,1,23.0769230769231
+"East Asia","Appropriate technical enablement",125,51,56,16,2,40.8
+"Other regions","Appropriate technical enablement",25,10,13,2,0,40
+"Western Europe","Appropriate technical enablement",182,97,69,9,9,53.2967032967033
+"North America","Financial mechanism suited to target group",347,101,34,206,6,29.1066282420749
+"Central/Eastern Europe","Financial mechanism suited to target group",26,6,1,18,1,23.0769230769231
+"East Asia","Financial mechanism suited to target group",125,4,3,118,0,3.2
+"Other regions","Financial mechanism suited to target group",25,14,4,6,1,56
+"Western Europe","Financial mechanism suited to target group",184,20,13,147,4,10.8695652173913
+"North America","Administrative guidance",340,150,0,0,7,44.1176470588235
+"Central/Eastern Europe","Administrative guidance",26,10,0,0,0,38.4615384615385
+"East Asia","Administrative guidance",123,35,0,0,2,28.4552845528455
+"Other regions","Administrative guidance",23,5,0,0,2,21.7391304347826
+"Western Europe","Administrative guidance",182,45,0,0,2,24.7252747252747
+"North America","Maintenance responsibility and support",347,32,74,241,0,9.22190201729107
+"Central/Eastern Europe","Maintenance responsibility and support",26,2,2,22,0,7.69230769230769
+"East Asia","Maintenance responsibility and support",125,4,23,98,0,3.2
+"Other regions","Maintenance responsibility and support",25,5,5,15,0,20
+"Western Europe","Maintenance responsibility and support",184,28,24,131,0,15.2173913043478
+"North America","Monitoring and review",347,98,0,0,0,28.2420749279539
+"Central/Eastern Europe","Monitoring and review",26,11,0,0,0,42.3076923076923
+"East Asia","Monitoring and review",125,18,0,0,0,14.4
+"Other regions","Monitoring and review",25,7,0,0,0,28
+"Western Europe","Monitoring and review",184,37,0,0,0,20.1086956521739
